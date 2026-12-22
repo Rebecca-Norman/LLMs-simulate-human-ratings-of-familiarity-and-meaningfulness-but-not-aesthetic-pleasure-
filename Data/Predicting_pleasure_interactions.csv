@@ -1,0 +1,973 @@
+"","triplet","phenomenon","condition","item","context","familiarity","meaningfulness","pleasure","pleasure_human"
+"1","V_01","verbing","creative","We wanted to museum the artifacts","In Context",3,6,3,2.5
+"2","V_02","verbing","creative","She had to folder the reports","In Context",4,6,3,3.5
+"3","V_03","verbing","creative","He wanted to motorbike his fiancé","In Context",5,6,5,2.5
+"4","V_04","verbing","creative","She had to wardrobe the gifts","In Context",4,6,5,3
+"5","V_05","verbing","creative","We had to cupboard our sweets","In Context",4,6,5,3
+"6","V_06","verbing","creative","They used to steamship the wood","In Context",5,6,4,4
+"7","V_07","verbing","creative","We used to magnet our notes","In Context",5,6,4,3.5
+"8","V_08","verbing","creative","We tried to alphabet our words","In Context",3,6,5,4.5
+"9","V_09","verbing","creative","I had to lantern the path","In Context",1,1,5,4.5
+"10","V_10","verbing","creative","They planned to highway the region","In Context",2,5,5,3
+"11","V_11","verbing","creative","He wanted to guitar the tune","In Context",3,6,3,2
+"12","V_12","verbing","creative","She used to spatula the pancakes","In Context",5,7,5,2.5
+"13","V_13","verbing","creative","He offered to glove her hand","In Context",3,6,5,4
+"14","V_14","verbing","creative","She prepared to scarecrow the birds","In Context",5,6,5,3.5
+"15","V_15","verbing","creative","We wanted to trophy our victories","In Context",5,6,5,5
+"16","V_16","verbing","creative","You used to banjo your songs","In Context",3,6,5,3
+"17","V_17","verbing","creative","I started to gallery the portraits","In Context",2,5,4,2
+"18","V_18","verbing","creative","He preferred to attic the boxes","In Context",3,6,4,3
+"19","V_19","verbing","creative","They chose to blacksmith the metal","In Context",6,7,5,3
+"20","V_20","verbing","creative","He used to whiskey his coffee","In Context",2,1,5,2
+"21","V_21","verbing","creative","They wanted to theatre their arguments","In Context",4,6,5,6
+"22","V_22","verbing","creative","You wanted to bouquet the flowers","In Context",3,6,5,2.5
+"23","V_23","verbing","creative","You had to scooter your friends","In Context",2,4,3,3
+"24","V_24","verbing","creative","He tried to equation the problem","In Context",3,6,2,3
+"25","V_25","verbing","creative","I preferred to paintbrush the contours","In Context",5,6,6,5
+"26","V_26","verbing","creative","They started to dossier the information","In Context",3,6,4,5
+"27","V_27","verbing","creative","He needed to napkin the wine","In Context",6,6,3,2
+"28","V_28","verbing","conventional","I needed an encyclopedia to define the term","In Context",6,6,3,4.5
+"29","V_29","verbing","conventional","They planned an anniversary to commemorate the event","In Context",5,7,3,5
+"30","V_30","verbing","conventional","She used a flask to conceal the liquor","In Context",5,6,5,5
+"31","V_31","verbing","conventional","They had an elevator to carry the tourists","In Context",6,6,3,4
+"32","V_32","verbing","conventional","We needed a banker to seal the deal","In Context",6,6,3,5
+"33","V_33","verbing","conventional","I tried my headlamp to light the cave","In Context",6,6,3,3
+"34","V_34","verbing","conventional","You used your logic to fit the pieces","In Context",5,6,5,4.5
+"35","V_35","verbing","conventional","He needed a politician to persuade the crowd","In Context",6,6,3,6
+"36","V_36","verbing","conventional","She wanted a tulip to fill the hole","In Context",4,6,6,4
+"37","V_37","verbing","conventional","I started an album to organize the photos","In Context",6,6,3,5
+"38","V_38","verbing","conventional","They prepared a barn to shelter the cows","In Context",6,7,3,4.5
+"39","V_39","verbing","conventional","We used the pantry to store the apples","In Context",6,6,3,5
+"40","V_40","verbing","conventional","They offered an artisan to carve the sculpture","In Context",5,6,5,5
+"41","V_41","verbing","conventional","You offered a tissue to blot the stain","In Context",5,6,5,5
+"42","V_42","verbing","conventional","They used a tanker to transport the oil","In Context",6,7,3,4
+"43","V_43","verbing","conventional","He chose an admiral to command the fleet","In Context",6,6,5,4
+"44","V_44","verbing","conventional","She sought a poet to compose a sonnet","In Context",5,6,6,5.5
+"45","V_45","verbing","conventional","We had a greenhouse to grow the tomatoes","In Context",6,7,5,4
+"46","V_46","verbing","conventional","You offered your sweater to cover the boy","In Context",6,7,5,5
+"47","V_47","verbing","conventional","I needed a whiteboard to sketch the ideas","In Context",6,6,5,4
+"48","V_48","verbing","conventional","You used a cellar to cool the wine","In Context",6,7,4,5
+"49","V_49","verbing","conventional","She tried some banana to sweeten the shake","In Context",6,6,3,4
+"50","V_50","verbing","conventional","She needed some paprika to season the dish","In Context",6,7,3,5
+"51","V_51","verbing","conventional","He used the chili to season his stir-fry","In Context",6,7,5,5
+"52","V_52","verbing","conventional","They demanded a seatbelt to secure their child","In Context",6,7,4,5
+"53","V_53","verbing","conventional","I wanted a tomato to strike the speaker","In Context",4,6,5,6
+"54","V_54","verbing","conventional","She chose an interval to space the exercises","In Context",5,6,5,4
+"55","V_55","verbing","anomalous","She started so portfolio her drawings","In Context",2,3,3,1
+"56","V_56","verbing","anomalous","He wanted ever plutonium his enemies","In Context",2,3,3,2.5
+"57","V_57","verbing","anomalous","I needed so lemon the tea","In Context",2,2,3,1
+"58","V_58","verbing","anomalous","She offered yet raincoat the child","In Context",3,5,4,1
+"59","V_59","verbing","anomalous","She chose yet colonel the troops","In Context",2,5,4,1.5
+"60","V_60","verbing","anomalous","I tried and nutmeg the curry","In Context",3,6,5,1
+"61","V_61","verbing","anomalous","He chose else porch the package","In Context",1,2,3,1
+"62","V_62","verbing","anomalous","We prepared yet flashlight the creatures","In Context",2,2,3,1
+"63","V_63","verbing","anomalous","He needed or chef this dinner","In Context",2,5,3,1
+"64","V_64","verbing","anomalous","We needed else framework the discussion","In Context",2,4,3,2
+"65","V_65","verbing","anomalous","I used if protein my meals","In Context",1,2,2,1
+"66","V_66","verbing","anomalous","They needed and lighthouse the coast","In Context",2,5,5,1
+"67","V_67","verbing","anomalous","They chose ever hostage the employees","In Context",2,5,3,1
+"68","V_68","verbing","anomalous","You needed ever toolbox the equipment","In Context",2,3,2,1
+"69","V_69","verbing","anomalous","She chose and blizzard the earth","In Context",2,5,6,1
+"70","V_70","verbing","anomalous","They requested very limousine the official","In Context",2,2,2,1
+"71","V_71","verbing","anomalous","They had else snowmobile the visitors","In Context",1,1,2,1
+"72","V_72","verbing","anomalous","They needed or ambulance the wounded","In Context",2,2,2,1
+"73","V_73","verbing","anomalous","We preferred and cinema the movie","In Context",3,5,4,1.5
+"74","V_74","verbing","anomalous","We chose and postcard the photo","In Context",5,6,3,2.5
+"75","V_75","verbing","anomalous","She offered or empathy her friend","In Context",5,6,6,1
+"76","V_76","verbing","anomalous","We started so timeline our future","In Context",3,5,4,1.5
+"77","V_77","verbing","anomalous","He used else skillet the onions","In Context",1,1,2,1
+"78","V_78","verbing","anomalous","We began very dictionary our secret language","In Context",2,5,4,2
+"79","V_79","verbing","anomalous","You started if horizon the landscape","In Context",2,2,3,1
+"80","V_80","verbing","anomalous","You used or thermos your coffee","In Context",2,4,3,1
+"81","V_81","verbing","anomalous","He wanted very goldsmith a bracelet","In Context",2,2,2,1
+"82","M_01","metaphor","creative","The bill barked at the man","In Context",3,4,6,5
+"83","M_02","metaphor","creative","The rain kissed her lips","In Context",5,6,5,6.5
+"84","M_03","metaphor","creative","The textbook snored on the desk","In Context",3,6,5,5.5
+"85","M_04","metaphor","creative","His back moaned for a massage","In Context",6,6,5,5
+"86","M_05","metaphor","creative","The date screeched to a stop","In Context",3,6,6,6
+"87","M_06","metaphor","creative","The news lumbered towards town","In Context",4,6,5,5.5
+"88","M_07","metaphor","creative","Her heart chirped at the fresh breeze","In Context",5,6,6,6
+"89","M_08","metaphor","creative","His skin shrieked at the scalding water","In Context",4,6,5,6
+"90","M_09","metaphor","creative","His feet stuttered on the big stage","In Context",5,6,5,5.5
+"91","M_10","metaphor","creative","Her smile clattered to the floor","In Context",3,6,6,6
+"92","M_11","metaphor","creative","The reef swallowed the fish","In Context",5,6,6,7
+"93","M_12","metaphor","creative","The spring wooed the girl","In Context",5,6,6,6
+"94","M_13","metaphor","creative","The purse hissed at the fakes","In Context",3,6,6,6
+"95","M_14","metaphor","creative","His tires wailed at the sudden stop","In Context",5,6,6,6
+"96","M_15","metaphor","creative","The banners clamoured at the voters","In Context",5,6,5,5
+"97","M_16","metaphor","creative","The resume mumbled to the manager","In Context",3,3,4,5
+"98","M_17","metaphor","creative","The plants whimpered in the shadows","In Context",3,6,5,6.5
+"99","M_18","metaphor","creative","Her faith wobbled at the sight","In Context",4,6,5,6
+"100","M_19","metaphor","creative","Their love sank within days","In Context",5,6,6,6
+"101","M_20","metaphor","creative","Her shoulder howled under the strain","In Context",5,6,6,6
+"102","M_21","metaphor","creative","The records cooed to the old man","In Context",3,5,5,6
+"103","M_22","metaphor","creative","The past chased the woman","In Context",5,6,5,7
+"104","M_23","metaphor","creative","His eyes chuckled at the cute note","In Context",6,6,5,7
+"105","M_24","metaphor","creative","The storm marched across the land","In Context",5,7,6,5.5
+"106","M_25","metaphor","creative","The engine napped in the shade","In Context",5,6,5,5
+"107","M_26","metaphor","creative","The sparks crawled across the wood","In Context",5,6,5,6
+"108","M_27","metaphor","creative","The tooth gasped from the pain","In Context",4,6,5,4
+"109","M_28","metaphor","conventional","The choir serenaded the lovers","In Context",6,7,6,6.5
+"110","M_29","metaphor","conventional","The villagers vomited ash","In Context",2,6,5,5.5
+"111","M_30","metaphor","conventional","The bouncer groaned at the new guests","In Context",6,6,4,5
+"112","M_31","metaphor","conventional","The voices whispered to the man","In Context",6,6,5,6.5
+"113","M_32","metaphor","conventional","The lord laughed at the poor","In Context",6,6,4,5
+"114","M_33","metaphor","conventional","The bug leaped into her ear","In Context",5,6,5,5.5
+"115","M_34","metaphor","conventional","His mother yowled at the spice","In Context",4,6,5,4
+"116","M_35","metaphor","conventional","The activist wept over the pollution","In Context",5,7,5,6
+"117","M_36","metaphor","conventional","The fans chanted to the surfer","In Context",6,7,5,4
+"118","M_37","metaphor","conventional","The girls tiptoed through the house","In Context",5,6,5,6
+"119","M_38","metaphor","conventional","The insects devoured the crop","In Context",6,7,4,5
+"120","M_39","metaphor","conventional","The friend knocked on the window","In Context",6,6,3,5
+"121","M_40","metaphor","conventional","The horses whined for water","In Context",6,7,5,5.5
+"122","M_41","metaphor","conventional","The conductor tugged at her sleeve","In Context",6,6,5,5
+"123","M_42","metaphor","conventional","The maids sighed at the sad scene","In Context",5,6,3,6
+"124","M_43","metaphor","conventional","The captain growled at the fishing vessel","In Context",6,7,5,5
+"125","M_44","metaphor","conventional","Her fists punched her husband","In Context",6,7,6,4
+"126","M_45","metaphor","conventional","The sweat dripped from the windows","In Context",5,6,4,5
+"127","M_46","metaphor","conventional","The guests danced above the city","In Context",6,6,6,6
+"128","M_47","metaphor","conventional","The kitten purred in the sunlight","In Context",6,7,6,6
+"129","M_48","metaphor","conventional","Her baby squealed during the long flight","In Context",6,7,4,5
+"130","M_49","metaphor","conventional","The poodle yelped in the rain","In Context",5,6,4,5
+"131","M_50","metaphor","conventional","The horses galloped across the plain","In Context",6,7,5,6
+"132","M_51","metaphor","conventional","The guards patrolled the coastline","In Context",6,7,3,5
+"133","M_52","metaphor","conventional","The birds lurked over the desert","In Context",5,6,5,6
+"134","M_53","metaphor","conventional","The beggar limped through the gate","In Context",5,6,4,6
+"135","M_54","metaphor","conventional","The cook murmured to the dieter","In Context",5,6,4,4.5
+"136","M_55","metaphor","anomalous","The trade swarmed through the window","In Context",4,6,5,2.5
+"137","M_56","metaphor","anomalous","His shot stumbled over an obstacle","In Context",5,6,5,3.5
+"138","M_57","metaphor","anomalous","The streak roamed the empty prairies","In Context",5,6,5,3.5
+"139","M_58","metaphor","anomalous","The bean shivered in the cave","In Context",3,6,3,3
+"140","M_59","metaphor","anomalous","The holes knelt before the king","In Context",2,6,6,3
+"141","M_60","metaphor","anomalous","The question waded into dark waters","In Context",3,6,5,4
+"142","M_61","metaphor","anomalous","His store whirred in the heat","In Context",4,6,5,4.5
+"143","M_62","metaphor","anomalous","The suites snarled at the gardener","In Context",4,6,6,4.5
+"144","M_63","metaphor","anomalous","The suction slipped into the room","In Context",3,5,5,2.5
+"145","M_64","metaphor","anomalous","The data whistled at the customer","In Context",3,3,4,3
+"146","M_65","metaphor","anomalous","The file cradled the child","In Context",2,5,7,3
+"147","M_66","metaphor","anomalous","The shrine slithered to the neighbours","In Context",2,5,6,4.5
+"148","M_67","metaphor","anomalous","The nostrils giggled at the programmer","In Context",2,2,4,3
+"149","M_68","metaphor","anomalous","The awards sang in the streets","In Context",3,4,5,4
+"150","M_69","metaphor","anomalous","The vein slept on the meadow","In Context",2,2,5,3
+"151","M_70","metaphor","anomalous","The hat grumbled at the darkening sky","In Context",3,3,5,5
+"152","M_71","metaphor","anomalous","His vines roared amongst the crowd","In Context",2,1,6,3
+"153","M_72","metaphor","anomalous","The phone embraced the diver","In Context",2,3,5,2
+"154","M_73","metaphor","anomalous","The print clawed at his chest","In Context",2,6,5,4
+"155","M_74","metaphor","anomalous","The field grunted at the narrow parking space","In Context",2,3,5,3
+"156","M_75","metaphor","anomalous","The resort fluttered through the air","In Context",4,6,5,4.5
+"157","M_76","metaphor","anomalous","The plank scurried through the forest","In Context",5,6,5,4
+"158","M_77","metaphor","anomalous","The cards paraded all over the town","In Context",4,6,3,4.5
+"159","M_78","metaphor","anomalous","The bus drank the dew","In Context",3,5,5,3
+"160","M_79","metaphor","anomalous","The portion sputtered to a halt","In Context",6,6,5,4
+"161","M_80","metaphor","anomalous","The pump sobbed in the dark","In Context",3,6,6,4
+"162","M_81","metaphor","anomalous","The clarity gnawed at the wood","In Context",3,5,5,5
+"163","V_01","verbing","conventional","We wanted a museum to keep the artifacts","In Context",6,7,6,4
+"164","V_02","verbing","conventional","She had a folder to file the reports","In Context",6,6,3,4
+"165","V_03","verbing","conventional","He wanted a motorbike to drive his fiancé","In Context",5,7,5,3
+"166","V_04","verbing","conventional","She had a wardrobe to hide the gifts","In Context",5,6,5,4
+"167","V_05","verbing","conventional","We had a cupboard to store our sweets","In Context",6,7,3,4
+"168","V_06","verbing","conventional","They used a steamship to carry the wood","In Context",6,6,4,4
+"169","V_07","verbing","conventional","We used a magnet to attach our notes","In Context",6,6,3,3
+"170","V_08","verbing","conventional","We tried an alphabet to spell our words","In Context",2,4,5,4
+"171","V_09","verbing","conventional","I had a lantern to light the path","In Context",6,7,5,4
+"172","V_10","verbing","conventional","They planned a highway to connect the region","In Context",6,6,4,4
+"173","V_11","verbing","conventional","He wanted a guitar to play the tune","In Context",6,6,5,4
+"174","V_12","verbing","conventional","She used a spatula to flip the pancakes","In Context",5,7,4,4
+"175","V_13","verbing","conventional","He offered his glove to cover her hand","In Context",5,6,5,4
+"176","V_14","verbing","conventional","She prepared a scarecrow to frighten the birds","In Context",4,7,5,3
+"177","V_15","verbing","conventional","We wanted a trophy to celebrate our victories","In Context",6,7,4,4
+"178","V_16","verbing","conventional","You used a banjo to perform your songs","In Context",5,6,4,4
+"179","V_17","verbing","conventional","I started a gallery to exhibit the portraits","In Context",6,6,5,4
+"180","V_18","verbing","conventional","He preferred the attic to store the boxes","In Context",4,7,5,4
+"181","V_19","verbing","conventional","They chose a blacksmith to shape the metal","In Context",6,6,5,4
+"182","V_20","verbing","conventional","He used the whiskey to spike his coffee","In Context",5,7,5,4
+"183","V_21","verbing","conventional","They wanted a theatre to perform their arguments","In Context",4,6,6,4
+"184","V_22","verbing","conventional","You wanted a bouquet to carry the flowers","In Context",5,6,5,5
+"185","V_23","verbing","conventional","You had a scooter to drive your friends","In Context",5,6,3,4
+"186","V_24","verbing","conventional","He tried an equation to solve the problem","In Context",6,6,3,4
+"187","V_25","verbing","conventional","I preferred a paintbrush to soften the contours","In Context",6,6,6,4
+"188","V_26","verbing","conventional","They started a dossier to compile the information","In Context",5,6,5,4
+"189","V_27","verbing","conventional","He needed a napkin to wipe the wine","In Context",6,6,2,3
+"190","V_28","verbing","anomalous","I needed else encyclopedia the term","In Context",1,3,3,1
+"191","V_29","verbing","anomalous","They planned if anniversary the event","In Context",1,2,2,2
+"192","V_30","verbing","anomalous","She used yet flask the liquor","In Context",2,3,5,2
+"193","V_31","verbing","anomalous","They had or elevator the tourists","In Context",2,2,3,2
+"194","V_32","verbing","anomalous","We needed if banker the deal","In Context",1,2,2,2
+"195","V_33","verbing","anomalous","I tried very headlamp the cave","In Context",1,2,2,2
+"196","V_34","verbing","anomalous","You used and logic the pieces","In Context",2,5,3,3
+"197","V_35","verbing","anomalous","He needed yet politician the crowd","In Context",1,2,3,2
+"198","V_36","verbing","anomalous","She wanted or tulip the hole","In Context",1,2,5,1
+"199","V_37","verbing","anomalous","I started so album the photos","In Context",2,2,2,2
+"200","V_38","verbing","anomalous","They prepared and barn the cows","In Context",3,6,3,1
+"201","V_39","verbing","anomalous","We used or pantry the apples","In Context",2,2,3,1
+"202","V_40","verbing","anomalous","They offered or artisan the sculpture","In Context",3,6,4,2
+"203","V_41","verbing","anomalous","You offered else tissue the stain","In Context",2,4,5,2
+"204","V_42","verbing","anomalous","They used else tanker the oil","In Context",1,2,2,1
+"205","V_43","verbing","anomalous","He chose yet admiral the fleet","In Context",2,5,3,2
+"206","V_44","verbing","anomalous","She sought very poet a sonnet","In Context",3,6,4,4
+"207","V_45","verbing","anomalous","We had and greenhouse the tomatoes","In Context",2,2,3,2
+"208","V_46","verbing","anomalous","You offered ever sweater the boy","In Context",3,6,5,1
+"209","V_47","verbing","anomalous","I needed if whiteboard the ideas","In Context",1,2,2,2
+"210","V_48","verbing","anomalous","You used so cellar the wine","In Context",2,5,4,2
+"211","V_49","verbing","anomalous","She tried very banana the shake","In Context",2,2,2,1
+"212","V_50","verbing","anomalous","She needed and paprika the dish","In Context",2,5,4,1
+"213","V_51","verbing","anomalous","He used ever chili his stir-fry","In Context",2,4,3,1
+"214","V_52","verbing","anomalous","They demanded so seatbelt their child","In Context",3,6,5,2
+"215","V_53","verbing","anomalous","I wanted and tomato the speaker","In Context",1,2,4,2
+"216","V_54","verbing","anomalous","She chose very interval the exercises","In Context",3,5,2,2
+"217","V_55","verbing","creative","She started to portfolio her drawings","In Context",3,6,3,3
+"218","V_56","verbing","creative","He wanted to plutonium his enemies","In Context",1,2,5,3
+"219","V_57","verbing","creative","I needed to lemon the tea","In Context",6,6,5,2
+"220","V_58","verbing","creative","She offered to raincoat the child","In Context",6,6,5,3
+"221","V_59","verbing","creative","She chose to colonel the troops","In Context",2,5,5,2
+"222","V_60","verbing","creative","I tried to nutmeg the curry","In Context",3,6,5,2
+"223","V_61","verbing","creative","He chose to porch the package","In Context",2,2,3,2
+"224","V_62","verbing","creative","We prepared to flashlight the creatures","In Context",4,6,4,2
+"225","V_63","verbing","creative","He needed to chef this dinner","In Context",4,6,3,2
+"226","V_64","verbing","creative","We needed to framework the discussion","In Context",5,6,3,4
+"227","V_65","verbing","creative","I used to protein my meals","In Context",5,6,5,2
+"228","V_66","verbing","creative","They needed to lighthouse the coast","In Context",3,6,6,2
+"229","V_67","verbing","creative","They chose to hostage the employees","In Context",5,7,5,4
+"230","V_68","verbing","creative","You needed to toolbox the equipment","In Context",6,6,2,2
+"231","V_69","verbing","creative","She chose to blizzard the earth","In Context",2,6,6,5
+"232","V_70","verbing","creative","They requested to limousine the official","In Context",3,6,3,2
+"233","V_71","verbing","creative","They had to snowmobile the visitors","In Context",4,6,4,2
+"234","V_72","verbing","creative","They needed to ambulance the wounded","In Context",6,6,3,4
+"235","V_73","verbing","creative","We preferred to cinema the movie","In Context",4,5,4,2
+"236","V_74","verbing","creative","We chose to postcard the photo","In Context",6,6,4,4
+"237","V_75","verbing","creative","She offered to empathy her friend","In Context",4,6,5,3
+"238","V_76","verbing","creative","We started to timeline our future","In Context",5,6,3,5
+"239","V_77","verbing","creative","He used to skillet the onions","In Context",6,6,5,2
+"240","V_78","verbing","creative","We began to dictionary our secret language","In Context",5,6,6,4
+"241","V_79","verbing","creative","You started to horizon the landscape","In Context",3,6,3,3
+"242","V_80","verbing","creative","You used to thermos your coffee","In Context",2,3,5,2
+"243","V_81","verbing","creative","He wanted to goldsmith a bracelet","In Context",6,6,5,2
+"244","M_01","metaphor","conventional","The dog barked at the man","In Context",3,6,3,3
+"245","M_02","metaphor","conventional","The prince kissed her lips","In Context",7,7,5,5
+"246","M_03","metaphor","conventional","The student snored on the desk","In Context",5,6,5,4
+"247","M_04","metaphor","conventional","His wife moaned for a massage","In Context",6,6,5,2
+"248","M_05","metaphor","conventional","The car screeched to a stop","In Context",6,6,5,5
+"249","M_06","metaphor","conventional","The bear lumbered towards town","In Context",5,7,5,5
+"250","M_07","metaphor","conventional","Her bird chirped at the fresh breeze","In Context",4,6,5,4
+"251","M_08","metaphor","conventional","His son shrieked at the scalding water","In Context",5,7,5,5
+"252","M_09","metaphor","conventional","His voice stuttered on the big stage","In Context",6,6,5,5
+"253","M_10","metaphor","conventional","Her keys clattered to the floor","In Context",6,6,5,5
+"254","M_11","metaphor","conventional","The bird swallowed the fish","In Context",5,6,5,4
+"255","M_12","metaphor","conventional","The boys wooed the girl","In Context",6,6,5,4
+"256","M_13","metaphor","conventional","The lady hissed at the fakes","In Context",6,6,5,5
+"257","M_14","metaphor","conventional","His wife wailed at the sudden stop","In Context",5,7,5,4
+"258","M_15","metaphor","conventional","The reporters clamoured at the voters","In Context",6,6,5,4
+"259","M_16","metaphor","conventional","The applicant mumbled to the manager","In Context",6,6,3,4
+"260","M_17","metaphor","conventional","The puppy whimpered in the shadows","In Context",5,6,5,5
+"261","M_18","metaphor","conventional","Her legs wobbled at the sight","In Context",5,6,5,5
+"262","M_19","metaphor","conventional","Their boat sank within days","In Context",5,6,4,4
+"263","M_20","metaphor","conventional","Her patient howled under the strain","In Context",6,7,5,5
+"264","M_21","metaphor","conventional","The pigeons cooed to the old man","In Context",4,6,4,5
+"265","M_22","metaphor","conventional","The cops chased the woman","In Context",6,7,3,4
+"266","M_23","metaphor","conventional","His men chuckled at the cute note","In Context",6,6,3,4
+"267","M_24","metaphor","conventional","The army marched across the land","In Context",6,7,3,4
+"268","M_25","metaphor","conventional","The driver napped in the shade","In Context",5,6,4,4
+"269","M_26","metaphor","conventional","The ants crawled across the wood","In Context",6,7,3,4
+"270","M_27","metaphor","conventional","The woman gasped from the pain","In Context",5,7,5,5
+"271","M_28","metaphor","anomalous","The burger serenaded the lovers","In Context",3,4,3,3
+"272","M_29","metaphor","anomalous","The terrace vomited ash","In Context",2,6,6,7
+"273","M_30","metaphor","anomalous","The debris groaned at the new guests","In Context",3,5,5,5
+"274","M_31","metaphor","anomalous","The procedures whispered to the man","In Context",3,6,6,5
+"275","M_32","metaphor","anomalous","The ray laughed at the poor","In Context",4,6,5,4
+"276","M_33","metaphor","anomalous","The bank leaped into her ear","In Context",3,6,5,3
+"277","M_34","metaphor","anomalous","His button yowled at the spice","In Context",2,5,5,3
+"278","M_35","metaphor","anomalous","The supper wept over the pollution","In Context",3,6,6,5
+"279","M_36","metaphor","anomalous","The gates chanted to the surfer","In Context",3,5,5,6
+"280","M_37","metaphor","anomalous","The orders tiptoed through the house","In Context",3,6,5,5
+"281","M_38","metaphor","anomalous","The valve devoured the crop","In Context",2,6,6,5
+"282","M_39","metaphor","anomalous","The souvenir knocked on the window","In Context",3,6,3,4
+"283","M_40","metaphor","anomalous","The phones whined for water","In Context",3,4,4,3
+"284","M_41","metaphor","anomalous","The mountains tugged at her sleeve","In Context",5,6,5,5
+"285","M_42","metaphor","anomalous","The haven sighed at the sad scene","In Context",3,6,5,5
+"286","M_43","metaphor","anomalous","The jackpot growled at the fishing vessel","In Context",2,3,6,5
+"287","M_44","metaphor","anomalous","Her bypass punched her husband","In Context",2,6,6,3
+"288","M_45","metaphor","anomalous","The suitcase dripped from the windows","In Context",5,6,5,3
+"289","M_46","metaphor","anomalous","The books danced above the city","In Context",5,6,6,7
+"290","M_47","metaphor","anomalous","The tickets purred in the sunlight","In Context",3,4,6,3
+"291","M_48","metaphor","anomalous","Her rice squealed during the long flight","In Context",3,3,4,3
+"292","M_49","metaphor","anomalous","The dessert yelped in the rain","In Context",2,2,5,4
+"293","M_50","metaphor","anomalous","The levels galloped across the plain","In Context",6,6,5,5
+"294","M_51","metaphor","anomalous","The tapes patrolled the coastline","In Context",2,5,4,3
+"295","M_52","metaphor","anomalous","The copy lurked over the desert","In Context",4,6,5,4
+"296","M_53","metaphor","anomalous","The ranch limped through the gate","In Context",4,6,5,4
+"297","M_54","metaphor","anomalous","The rags murmured to the dieter","In Context",3,3,5,4
+"298","M_55","metaphor","creative","The noise swarmed through the window","In Context",5,6,5,6
+"299","M_56","metaphor","creative","His mind stumbled over an obstacle","In Context",5,6,5,6
+"300","M_57","metaphor","creative","The hunger roamed the empty prairies","In Context",6,7,6,6
+"301","M_58","metaphor","creative","The echo shivered in the cave","In Context",5,6,5,5
+"302","M_59","metaphor","creative","The gifts knelt before the king","In Context",5,6,5,5
+"303","M_60","metaphor","creative","The business waded into dark waters","In Context",4,6,5,5
+"304","M_61","metaphor","creative","His brain whirred in the heat","In Context",5,6,6,6
+"305","M_62","metaphor","creative","The thorns snarled at the gardener","In Context",5,6,6,6
+"306","M_63","metaphor","creative","The sadness slipped into the room","In Context",5,6,5,5
+"307","M_64","metaphor","creative","The sale whistled at the customer","In Context",5,6,4,6
+"308","M_65","metaphor","creative","The moon cradled the child","In Context",4,7,6,7
+"309","M_66","metaphor","creative","The rumour slithered to the neighbours","In Context",5,6,5,7
+"310","M_67","metaphor","creative","The warnings giggled at the programmer","In Context",2,3,6,6
+"311","M_68","metaphor","creative","The sirens sang in the streets","In Context",6,6,6,7
+"312","M_69","metaphor","creative","The mist slept on the meadow","In Context",4,6,5,7
+"313","M_70","metaphor","creative","The sun grumbled at the darkening sky","In Context",3,5,6,7
+"314","M_71","metaphor","creative","His curls roared amongst the crowd","In Context",5,6,6,6
+"315","M_72","metaphor","creative","The water embraced the diver","In Context",5,6,6,7
+"316","M_73","metaphor","creative","The panic clawed at his chest","In Context",5,7,6,7
+"317","M_74","metaphor","creative","The truck grunted at the narrow parking space","In Context",4,6,4,6
+"318","M_75","metaphor","creative","The melody fluttered through the air","In Context",6,6,6,7
+"319","M_76","metaphor","creative","The brook scurried through the forest","In Context",5,6,5,5
+"320","M_77","metaphor","creative","The stars paraded all over the town","In Context",5,6,5,6
+"321","M_78","metaphor","creative","The sun drank the dew","In Context",3,6,6,7
+"322","M_79","metaphor","creative","The chatter sputtered to a halt","In Context",5,6,5,6
+"323","M_80","metaphor","creative","The toys sobbed in the dark","In Context",5,6,5,6
+"324","M_81","metaphor","creative","The neglect gnawed at the wood","In Context",5,6,5,7
+"325","V_01","verbing","anomalous","We wanted very museum the artifacts","In Context",2,3,3,2
+"326","V_02","verbing","anomalous","She had if folder the reports","In Context",1,1,2,2
+"327","V_03","verbing","anomalous","He wanted if motorbike his fiancé","In Context",2,2,2,1.5
+"328","V_04","verbing","anomalous","She had or wardrobe the gifts","In Context",2,2,3,1.5
+"329","V_05","verbing","anomalous","We had so cupboard our sweets","In Context",1,1,2,3
+"330","V_06","verbing","anomalous","They used so steamship the wood","In Context",1,2,2,2
+"331","V_07","verbing","anomalous","We used if magnet our notes","In Context",2,2,2,1
+"332","V_08","verbing","anomalous","We tried very alphabet our words","In Context",2,2,2,2.5
+"333","V_09","verbing","anomalous","I had if lantern the path","In Context",2,1,2,2
+"334","V_10","verbing","anomalous","They planned ever highway the region","In Context",3,5,4,2
+"335","V_11","verbing","anomalous","He wanted else guitar the tune","In Context",2,2,2,2
+"336","V_12","verbing","anomalous","She used if spatula the pancakes","In Context",1,2,2,1.5
+"337","V_13","verbing","anomalous","He offered ever glove her hand","In Context",3,2,3,4
+"338","V_14","verbing","anomalous","She prepared very scarecrow the birds","In Context",2,2,2,1.5
+"339","V_15","verbing","anomalous","We wanted else trophy our victories","In Context",2,2,2,2
+"340","V_16","verbing","anomalous","You used so banjo your songs","In Context",2,3,3,1.5
+"341","V_17","verbing","anomalous","I started yet gallery the portraits","In Context",2,3,3,2
+"342","V_18","verbing","anomalous","He preferred yet attic the boxes","In Context",2,2,3,2.5
+"343","V_19","verbing","anomalous","They chose else blacksmith the metal","In Context",1,2,2,2
+"344","V_20","verbing","anomalous","He used and whiskey his coffee","In Context",2,1,2,2.5
+"345","V_21","verbing","anomalous","They wanted so theatre their arguments","In Context",2,5,5,2.5
+"346","V_22","verbing","anomalous","You wanted yet bouquet the flowers","In Context",3,6,3,4.5
+"347","V_23","verbing","anomalous","You had ever scooter your friends","In Context",1,1,2,2
+"348","V_24","verbing","anomalous","He tried ever equation the problem","In Context",3,5,3,2
+"349","V_25","verbing","anomalous","I preferred ever paintbrush the contours","In Context",2,6,5,2.5
+"350","V_26","verbing","anomalous","They started ever dossier the information","In Context",2,2,2,2
+"351","V_27","verbing","anomalous","He needed or napkin the wine","In Context",2,2,3,2
+"352","V_28","verbing","creative","I needed to encyclopedia the term","In Context",3,6,4,3
+"353","V_29","verbing","creative","They planned to anniversary the event","In Context",5,6,2,2.5
+"354","V_30","verbing","creative","She used to flask the liquor","In Context",4,6,5,4
+"355","V_31","verbing","creative","They had to elevator the tourists","In Context",3,2,3,2.5
+"356","V_32","verbing","creative","We needed to banker the deal","In Context",3,6,4,3.5
+"357","V_33","verbing","creative","I tried to headlamp the cave","In Context",4,6,5,2
+"358","V_34","verbing","creative","You used to logic the pieces","In Context",4,6,6,4
+"359","V_35","verbing","creative","He needed to politician the crowd","In Context",2,2,2,2.5
+"360","V_36","verbing","creative","She wanted to tulip the hole","In Context",1,2,5,4
+"361","V_37","verbing","creative","I started to album the photos","In Context",5,7,4,4
+"362","V_38","verbing","creative","They prepared to barn the cows","In Context",4,6,3,5
+"363","V_39","verbing","creative","We used to pantry the apples","In Context",4,6,5,3
+"364","V_40","verbing","creative","They offered to artisan the sculpture","In Context",2,6,5,3.5
+"365","V_41","verbing","creative","You offered to tissue the stain","In Context",5,6,5,4.5
+"366","V_42","verbing","creative","They used to tanker the oil","In Context",6,6,5,4
+"367","V_43","verbing","creative","He chose to admiral the fleet","In Context",2,6,5,3
+"368","V_44","verbing","creative","She sought to poet a sonnet","In Context",6,6,6,4.5
+"369","V_45","verbing","creative","We had to greenhouse the tomatoes","In Context",2,5,4,4
+"370","V_46","verbing","creative","You offered to sweater the boy","In Context",4,6,6,4
+"371","V_47","verbing","creative","I needed to whiteboard the ideas","In Context",5,6,5,5
+"372","V_48","verbing","creative","You used to cellar the wine","In Context",6,7,5,2
+"373","V_49","verbing","creative","She tried to banana the shake","In Context",2,2,2,3
+"374","V_50","verbing","creative","She needed to paprika the dish","In Context",2,7,4,5
+"375","V_51","verbing","creative","He used to chili his stir-fry","In Context",5,6,5,3
+"376","V_52","verbing","creative","They demanded to seatbelt their child","In Context",6,7,5,3.5
+"377","V_53","verbing","creative","I wanted to tomato the speaker","In Context",2,6,5,3.5
+"378","V_54","verbing","creative","She chose to interval the exercises","In Context",5,6,5,5
+"379","V_55","verbing","conventional","She started a portfolio to gather her drawings","In Context",5,7,3,4.5
+"380","V_56","verbing","conventional","He wanted the plutonium to strike his enemies","In Context",6,7,6,3
+"381","V_57","verbing","conventional","I needed a lemon to flavour the tea","In Context",6,7,4,6
+"382","V_58","verbing","conventional","She offered her raincoat to protect the child","In Context",5,7,6,6
+"383","V_59","verbing","conventional","She chose a colonel to lead the troops","In Context",6,7,5,4.5
+"384","V_60","verbing","conventional","I tried some nutmeg to save the curry","In Context",4,6,5,5
+"385","V_61","verbing","conventional","He chose the porch to deposit the package","In Context",5,6,4,4.5
+"386","V_62","verbing","conventional","We prepared a flashlight to blind the creatures","In Context",5,6,5,5
+"387","V_63","verbing","conventional","He needed a chef to cook this dinner","In Context",6,7,3,5
+"388","V_64","verbing","conventional","We needed a framework to structure the discussion","In Context",5,7,3,5.5
+"389","V_65","verbing","conventional","I used the protein to supplement my meals","In Context",6,6,3,4.5
+"390","V_66","verbing","conventional","They needed a lighthouse to mark the coast","In Context",5,7,5,5
+"391","V_67","verbing","conventional","They chose a hostage to represent the employees","In Context",4,6,5,4
+"392","V_68","verbing","conventional","You needed a toolbox to organize the equipment","In Context",6,7,2,5
+"393","V_69","verbing","conventional","She chose a blizzard to plague the earth","In Context",3,6,6,5
+"394","V_70","verbing","conventional","They requested a limousine to transport the official","In Context",6,7,3,4.5
+"395","V_71","verbing","conventional","They had a snowmobile to transport the visitors","In Context",6,7,3,4.5
+"396","V_72","verbing","conventional","They needed an ambulance to carry the wounded","In Context",6,7,3,5.5
+"397","V_73","verbing","conventional","We preferred the cinema to watch the movie","In Context",6,6,4,5
+"398","V_74","verbing","conventional","We chose a postcard to send the photo","In Context",6,6,3,4.5
+"399","V_75","verbing","conventional","She offered her empathy to comfort her friend","In Context",5,7,6,5
+"400","V_76","verbing","conventional","We started a timeline to plan our future","In Context",6,7,3,4.5
+"401","V_77","verbing","conventional","He used a skillet to fry the onions","In Context",6,7,3,5.5
+"402","V_78","verbing","conventional","We began a dictionary to record our secret language","In Context",3,6,6,6
+"403","V_79","verbing","conventional","You started the horizon to frame the landscape","In Context",3,6,5,4
+"404","V_80","verbing","conventional","You used a thermos to keep your coffee","In Context",6,6,4,4.5
+"405","V_81","verbing","conventional","He wanted a goldsmith to make a bracelet","In Context",6,7,3,5
+"406","M_01","metaphor","anomalous","The step barked at the man","In Context",3,3,4,4
+"407","M_02","metaphor","anomalous","The desk kissed her lips","In Context",2,4,5,2.5
+"408","M_03","metaphor","anomalous","The pipeline snored on the desk","In Context",2,5,5,3.5
+"409","M_04","metaphor","anomalous","His room moaned for a massage","In Context",4,6,6,4
+"410","M_05","metaphor","anomalous","The king screeched to a stop","In Context",6,6,6,4
+"411","M_06","metaphor","anomalous","The plan lumbered towards town","In Context",3,6,4,4.5
+"412","M_07","metaphor","anomalous","Her drink chirped at the fresh breeze","In Context",2,2,3,5
+"413","M_08","metaphor","anomalous","His drug shrieked at the scalding water","In Context",1,2,6,3
+"414","M_09","metaphor","anomalous","His road stuttered on the big stage","In Context",2,5,5,3
+"415","M_10","metaphor","anomalous","Her beach clattered to the floor","In Context",3,6,5,3
+"416","M_11","metaphor","anomalous","The visa swallowed the fish","In Context",2,3,5,2
+"417","M_12","metaphor","anomalous","The spread wooed the girl","In Context",4,6,5,5
+"418","M_13","metaphor","anomalous","The cabin hissed at the fakes","In Context",4,6,6,4
+"419","M_14","metaphor","anomalous","His deals wailed at the sudden stop","In Context",2,3,5,3
+"420","M_15","metaphor","anomalous","The turnips clamoured at the voters","In Context",2,4,3,3
+"421","M_16","metaphor","anomalous","The vacuum mumbled to the manager","In Context",2,2,3,4
+"422","M_17","metaphor","anomalous","The stores whimpered in the shadows","In Context",3,6,6,5
+"423","M_18","metaphor","anomalous","Her waste wobbled at the sight","In Context",3,5,3,3.5
+"424","M_19","metaphor","anomalous","Their stop sank within days","In Context",3,6,5,3
+"425","M_20","metaphor","anomalous","Her painting howled under the strain","In Context",4,6,6,5.5
+"426","M_21","metaphor","anomalous","The minutes cooed to the old man","In Context",3,3,5,5
+"427","M_22","metaphor","anomalous","The sort chased the woman","In Context",4,6,4,3
+"428","M_23","metaphor","anomalous","His city chuckled at the cute note","In Context",3,5,4,6
+"429","M_24","metaphor","anomalous","The toast marched across the land","In Context",2,6,5,3
+"430","M_25","metaphor","anomalous","The jacket napped in the shade","In Context",5,6,5,3.5
+"431","M_26","metaphor","anomalous","The hotels crawled across the wood","In Context",3,5,5,3
+"432","M_27","metaphor","anomalous","The pound gasped from the pain","In Context",5,6,6,3
+"433","M_28","metaphor","creative","The sunset serenaded the lovers","In Context",6,6,7,6.5
+"434","M_29","metaphor","creative","The volcano vomited ash","In Context",3,7,6,6
+"435","M_30","metaphor","creative","The tavern groaned at the new guests","In Context",5,6,5,5
+"436","M_31","metaphor","creative","The cigarettes whispered to the man","In Context",5,6,6,6
+"437","M_32","metaphor","creative","The law laughed at the poor","In Context",5,6,6,6.5
+"438","M_33","metaphor","creative","The song leaped into her ear","In Context",4,6,6,6
+"439","M_34","metaphor","creative","His tongue yowled at the spice","In Context",3,6,6,6
+"440","M_35","metaphor","creative","The forest wept over the pollution","In Context",4,6,6,5.5
+"441","M_36","metaphor","creative","The waves chanted to the surfer","In Context",3,6,6,5
+"442","M_37","metaphor","creative","The sounds tiptoed through the house","In Context",5,6,5,6
+"443","M_38","metaphor","creative","The frost devoured the crop","In Context",5,6,6,6
+"444","M_39","metaphor","creative","The sunlight knocked on the window","In Context",6,6,5,6
+"445","M_40","metaphor","creative","The fields whined for water","In Context",3,6,5,5.5
+"446","M_41","metaphor","creative","The questions tugged at her sleeve","In Context",5,6,5,6
+"447","M_42","metaphor","creative","The house sighed at the sad scene","In Context",3,5,5,6
+"448","M_43","metaphor","creative","The cruiser growled at the fishing vessel","In Context",6,6,5,5
+"449","M_44","metaphor","creative","Her glance punched her husband","In Context",5,6,6,6
+"450","M_45","metaphor","creative","The laughter dripped from the windows","In Context",4,6,5,6
+"451","M_46","metaphor","creative","The stars danced above the city","In Context",6,6,5,7
+"452","M_47","metaphor","creative","The flowers purred in the sunlight","In Context",4,6,6,5.5
+"453","M_48","metaphor","creative","Her knee squealed during the long flight","In Context",5,6,3,3.5
+"454","M_49","metaphor","creative","The leather yelped in the rain","In Context",2,5,5,4
+"455","M_50","metaphor","creative","The clouds galloped across the plain","In Context",6,6,6,5.5
+"456","M_51","metaphor","creative","The waves patrolled the coastline","In Context",5,6,5,5
+"457","M_52","metaphor","creative","The moon lurked over the desert","In Context",4,6,5,5.5
+"458","M_53","metaphor","creative","The wagon limped through the gate","In Context",5,6,5,5.5
+"459","M_54","metaphor","creative","The pies murmured to the dieter","In Context",3,4,5,5
+"460","M_55","metaphor","conventional","The wasps swarmed through the window","In Context",6,7,5,5
+"461","M_56","metaphor","conventional","His legs stumbled over an obstacle","In Context",6,6,4,4
+"462","M_57","metaphor","conventional","The bison roamed the empty prairies","In Context",6,7,5,5.5
+"463","M_58","metaphor","conventional","The hiker shivered in the cave","In Context",6,7,3,5
+"464","M_59","metaphor","conventional","The envoy knelt before the king","In Context",6,7,5,3.5
+"465","M_60","metaphor","conventional","The swimmers waded into dark waters","In Context",5,6,4,5
+"466","M_61","metaphor","conventional","His fan whirred in the heat","In Context",6,7,3,5
+"467","M_62","metaphor","conventional","The neighbour snarled at the gardener","In Context",6,7,5,5
+"468","M_63","metaphor","conventional","The servant slipped into the room","In Context",5,7,5,6
+"469","M_64","metaphor","conventional","The clerk whistled at the customer","In Context",5,6,3,5
+"470","M_65","metaphor","conventional","The dad cradled the child","In Context",6,7,6,5
+"471","M_66","metaphor","conventional","The snake slithered to the neighbours","In Context",6,6,5,3.5
+"472","M_67","metaphor","conventional","The trainees giggled at the programmer","In Context",5,6,4,4.5
+"473","M_68","metaphor","conventional","The busker sang in the streets","In Context",6,7,4,4.5
+"474","M_69","metaphor","conventional","The sheep slept on the meadow","In Context",6,7,3,5.5
+"475","M_70","metaphor","conventional","The man grumbled at the darkening sky","In Context",6,6,4,4.5
+"476","M_71","metaphor","conventional","His voice roared amongst the crowd","In Context",6,7,6,5
+"477","M_72","metaphor","conventional","The coach embraced the diver","In Context",7,7,5,5.5
+"478","M_73","metaphor","conventional","The tiger clawed at his chest","In Context",6,7,6,5.5
+"479","M_74","metaphor","conventional","The driver grunted at the narrow parking space","In Context",5,6,4,4.5
+"480","M_75","metaphor","conventional","The leaves fluttered through the air","In Context",6,6,5,6
+"481","M_76","metaphor","conventional","The squirrel scurried through the forest","In Context",6,6,4,5
+"482","M_77","metaphor","conventional","The troops paraded all over the town","In Context",6,7,3,6
+"483","M_78","metaphor","conventional","The bees drank the dew","In Context",6,7,4,6
+"484","M_79","metaphor","conventional","The engine sputtered to a halt","In Context",6,7,6,3.5
+"485","M_80","metaphor","conventional","The child sobbed in the dark","In Context",5,7,4,6
+"486","M_81","metaphor","conventional","The rodents gnawed at the wood","In Context",6,7,5,6
+"487","V_01","verbing","creative","We wanted to museum the artifacts","In Isolation",2,2,2,4
+"488","V_02","verbing","creative","She had to folder the reports","In Isolation",2,2,2,3
+"489","V_03","verbing","creative","He wanted to motorbike his fiancé","In Isolation",1,2,2,2
+"490","V_04","verbing","creative","She had to wardrobe the gifts","In Isolation",2,2,3,4
+"491","V_05","verbing","creative","We had to cupboard our sweets","In Isolation",1,2,3,2
+"492","V_06","verbing","creative","They used to steamship the wood","In Isolation",1,3,2,4
+"493","V_07","verbing","creative","We used to magnet our notes","In Isolation",4,6,3,2
+"494","V_08","verbing","creative","We tried to alphabet our words","In Isolation",4,6,3,3
+"495","V_09","verbing","creative","I had to lantern the path","In Isolation",1,2,5,4
+"496","V_10","verbing","creative","They planned to highway the region","In Isolation",1,2,3,2
+"497","V_11","verbing","creative","He wanted to guitar the tune","In Isolation",1,2,2,1
+"498","V_12","verbing","creative","She used to spatula the pancakes","In Isolation",1,1,2,2
+"499","V_13","verbing","creative","He offered to glove her hand","In Isolation",2,6,3,4
+"500","V_14","verbing","creative","She prepared to scarecrow the birds","In Isolation",2,5,3,3
+"501","V_15","verbing","creative","We wanted to trophy our victories","In Isolation",3,6,2,4
+"502","V_16","verbing","creative","You used to banjo your songs","In Isolation",1,2,3,3
+"503","V_17","verbing","creative","I started to gallery the portraits","In Isolation",1,2,2,3
+"504","V_18","verbing","creative","He preferred to attic the boxes","In Isolation",1,1,2,2
+"505","V_19","verbing","creative","They chose to blacksmith the metal","In Isolation",2,5,5,2
+"506","V_20","verbing","creative","He used to whiskey his coffee","In Isolation",1,1,2,3
+"507","V_21","verbing","creative","They wanted to theatre their arguments","In Isolation",1,2,3,3
+"508","V_22","verbing","creative","You wanted to bouquet the flowers","In Isolation",2,4,3,2
+"509","V_23","verbing","creative","You had to scooter your friends","In Isolation",2,2,2,2
+"510","V_24","verbing","creative","He tried to equation the problem","In Isolation",2,3,3,2
+"511","V_25","verbing","creative","I preferred to paintbrush the contours","In Isolation",1,5,5,3
+"512","V_26","verbing","creative","They started to dossier the information","In Isolation",1,2,2,4
+"513","V_27","verbing","creative","He needed to napkin the wine","In Isolation",2,2,3,2
+"514","V_28","verbing","conventional","I needed an encyclopedia to define the term","In Isolation",6,7,3,5
+"515","V_29","verbing","conventional","They planned an anniversary to commemorate the event","In Isolation",4,7,3,5
+"516","V_30","verbing","conventional","She used a flask to conceal the liquor","In Isolation",3,7,5,5
+"517","V_31","verbing","conventional","They had an elevator to carry the tourists","In Isolation",2,6,2,4
+"518","V_32","verbing","conventional","We needed a banker to seal the deal","In Isolation",5,6,5,5
+"519","V_33","verbing","conventional","I tried my headlamp to light the cave","In Isolation",3,6,4,3
+"520","V_34","verbing","conventional","You used your logic to fit the pieces","In Isolation",5,6,5,5
+"521","V_35","verbing","conventional","He needed a politician to persuade the crowd","In Isolation",5,7,3,6
+"522","V_36","verbing","conventional","She wanted a tulip to fill the hole","In Isolation",3,6,5,4
+"523","V_37","verbing","conventional","I started an album to organize the photos","In Isolation",5,7,4,5
+"524","V_38","verbing","conventional","They prepared a barn to shelter the cows","In Isolation",5,7,3,4
+"525","V_39","verbing","conventional","We used the pantry to store the apples","In Isolation",5,7,2,5
+"526","V_40","verbing","conventional","They offered an artisan to carve the sculpture","In Isolation",3,6,5,5
+"527","V_41","verbing","conventional","You offered a tissue to blot the stain","In Isolation",5,7,3,5
+"528","V_42","verbing","conventional","They used a tanker to transport the oil","In Isolation",4,7,3,4
+"529","V_43","verbing","conventional","He chose an admiral to command the fleet","In Isolation",5,7,6,4
+"530","V_44","verbing","conventional","She sought a poet to compose a sonnet","In Isolation",4,7,6,5
+"531","V_45","verbing","conventional","We had a greenhouse to grow the tomatoes","In Isolation",6,7,3,5
+"532","V_46","verbing","conventional","You offered your sweater to cover the boy","In Isolation",5,7,3,5
+"533","V_47","verbing","conventional","I needed a whiteboard to sketch the ideas","In Isolation",6,7,3,5
+"534","V_48","verbing","conventional","You used a cellar to cool the wine","In Isolation",4,7,5,4
+"535","V_49","verbing","conventional","She tried some banana to sweeten the shake","In Isolation",4,6,2,5
+"536","V_50","verbing","conventional","She needed some paprika to season the dish","In Isolation",5,7,3,5
+"537","V_51","verbing","conventional","He used the chili to season his stir-fry","In Isolation",5,7,3,5
+"538","V_52","verbing","conventional","They demanded a seatbelt to secure their child","In Isolation",4,7,3,4
+"539","V_53","verbing","conventional","I wanted a tomato to strike the speaker","In Isolation",1,1,4,6
+"540","V_54","verbing","conventional","She chose an interval to space the exercises","In Isolation",3,7,3,4
+"541","V_55","verbing","anomalous","She started so portfolio her drawings","In Isolation",1,1,2,2
+"542","V_56","verbing","anomalous","He wanted ever plutonium his enemies","In Isolation",1,1,4,1
+"543","V_57","verbing","anomalous","I needed so lemon the tea","In Isolation",1,2,2,2
+"544","V_58","verbing","anomalous","She offered yet raincoat the child","In Isolation",1,2,3,1
+"545","V_59","verbing","anomalous","She chose yet colonel the troops","In Isolation",1,2,2,1
+"546","V_60","verbing","anomalous","I tried and nutmeg the curry","In Isolation",1,2,4,1
+"547","V_61","verbing","anomalous","He chose else porch the package","In Isolation",1,1,2,1
+"548","V_62","verbing","anomalous","We prepared yet flashlight the creatures","In Isolation",1,1,2,2
+"549","V_63","verbing","anomalous","He needed or chef this dinner","In Isolation",1,2,3,1
+"550","V_64","verbing","anomalous","We needed else framework the discussion","In Isolation",1,3,3,1
+"551","V_65","verbing","anomalous","I used if protein my meals","In Isolation",1,5,2,1
+"552","V_66","verbing","anomalous","They needed and lighthouse the coast","In Isolation",1,2,3,2
+"553","V_67","verbing","anomalous","They chose ever hostage the employees","In Isolation",1,1,2,1
+"554","V_68","verbing","anomalous","You needed ever toolbox the equipment","In Isolation",1,2,2,2
+"555","V_69","verbing","anomalous","She chose and blizzard the earth","In Isolation",1,1,3,1
+"556","V_70","verbing","anomalous","They requested very limousine the official","In Isolation",2,3,3,1
+"557","V_71","verbing","anomalous","They had else snowmobile the visitors","In Isolation",1,1,2,1
+"558","V_72","verbing","anomalous","They needed or ambulance the wounded","In Isolation",1,3,3,2
+"559","V_73","verbing","anomalous","We preferred and cinema the movie","In Isolation",1,2,2,1
+"560","V_74","verbing","anomalous","We chose and postcard the photo","In Isolation",2,5,3,2
+"561","V_75","verbing","anomalous","She offered or empathy her friend","In Isolation",3,6,3,1
+"562","V_76","verbing","anomalous","We started so timeline our future","In Isolation",1,2,3,2
+"563","V_77","verbing","anomalous","He used else skillet the onions","In Isolation",1,1,2,1
+"564","V_78","verbing","anomalous","We began very dictionary our secret language","In Isolation",1,2,3,1
+"565","V_79","verbing","anomalous","You started if horizon the landscape","In Isolation",1,1,2,1
+"566","V_80","verbing","anomalous","You used or thermos your coffee","In Isolation",1,2,2,1
+"567","V_81","verbing","anomalous","He wanted very goldsmith a bracelet","In Isolation",1,2,2,1
+"568","M_01","metaphor","creative","The bill barked at the man","In Isolation",1,1,5,5
+"569","M_02","metaphor","creative","The rain kissed her lips","In Isolation",4,6,6,6
+"570","M_03","metaphor","creative","The textbook snored on the desk","In Isolation",3,6,4,4
+"571","M_04","metaphor","creative","His back moaned for a massage","In Isolation",3,6,5,5
+"572","M_05","metaphor","creative","The date screeched to a stop","In Isolation",3,6,5,3
+"573","M_06","metaphor","creative","The news lumbered towards town","In Isolation",4,6,5,5
+"574","M_07","metaphor","creative","Her heart chirped at the fresh breeze","In Isolation",3,6,6,4
+"575","M_08","metaphor","creative","His skin shrieked at the scalding water","In Isolation",1,1,6,6
+"576","M_09","metaphor","creative","His feet stuttered on the big stage","In Isolation",4,6,4,6
+"577","M_10","metaphor","creative","Her smile clattered to the floor","In Isolation",2,1,2,5
+"578","M_11","metaphor","creative","The reef swallowed the fish","In Isolation",3,6,6,5
+"579","M_12","metaphor","creative","The spring wooed the girl","In Isolation",3,6,6,3
+"580","M_13","metaphor","creative","The purse hissed at the fakes","In Isolation",2,5,6,3
+"581","M_14","metaphor","creative","His tires wailed at the sudden stop","In Isolation",5,7,5,5
+"582","M_15","metaphor","creative","The banners clamoured at the voters","In Isolation",3,6,5,3
+"583","M_16","metaphor","creative","The resume mumbled to the manager","In Isolation",1,2,5,4
+"584","M_17","metaphor","creative","The plants whimpered in the shadows","In Isolation",4,6,5,5
+"585","M_18","metaphor","creative","Her faith wobbled at the sight","In Isolation",4,6,5,5
+"586","M_19","metaphor","creative","Their love sank within days","In Isolation",4,6,5,5
+"587","M_20","metaphor","creative","Her shoulder howled under the strain","In Isolation",3,6,6,5
+"588","M_21","metaphor","creative","The records cooed to the old man","In Isolation",2,4,5,3
+"589","M_22","metaphor","creative","The past chased the woman","In Isolation",3,6,6,5
+"590","M_23","metaphor","creative","His eyes chuckled at the cute note","In Isolation",4,6,4,5
+"591","M_24","metaphor","creative","The storm marched across the land","In Isolation",6,7,5,6
+"592","M_25","metaphor","creative","The engine napped in the shade","In Isolation",3,6,5,3
+"593","M_26","metaphor","creative","The sparks crawled across the wood","In Isolation",3,6,5,4
+"594","M_27","metaphor","creative","The tooth gasped from the pain","In Isolation",2,6,5,5
+"595","M_28","metaphor","conventional","The choir serenaded the lovers","In Isolation",6,7,6,6
+"596","M_29","metaphor","conventional","The villagers vomited ash","In Isolation",1,6,3,4
+"597","M_30","metaphor","conventional","The bouncer groaned at the new guests","In Isolation",5,7,4,6
+"598","M_31","metaphor","conventional","The voices whispered to the man","In Isolation",5,7,6,6
+"599","M_32","metaphor","conventional","The lord laughed at the poor","In Isolation",3,6,5,5
+"600","M_33","metaphor","conventional","The bug leaped into her ear","In Isolation",2,6,4,5
+"601","M_34","metaphor","conventional","His mother yowled at the spice","In Isolation",2,3,3,4
+"602","M_35","metaphor","conventional","The activist wept over the pollution","In Isolation",4,7,5,5
+"603","M_36","metaphor","conventional","The fans chanted to the surfer","In Isolation",4,7,5,5
+"604","M_37","metaphor","conventional","The girls tiptoed through the house","In Isolation",6,7,5,5
+"605","M_38","metaphor","conventional","The insects devoured the crop","In Isolation",4,7,3,5
+"606","M_39","metaphor","conventional","The friend knocked on the window","In Isolation",6,7,3,4
+"607","M_40","metaphor","conventional","The horses whined for water","In Isolation",3,6,3,5
+"608","M_41","metaphor","conventional","The conductor tugged at her sleeve","In Isolation",5,7,5,5
+"609","M_42","metaphor","conventional","The maids sighed at the sad scene","In Isolation",5,6,3,6
+"610","M_43","metaphor","conventional","The captain growled at the fishing vessel","In Isolation",5,7,5,5
+"611","M_44","metaphor","conventional","Her fists punched her husband","In Isolation",5,7,5,5
+"612","M_45","metaphor","conventional","The sweat dripped from the windows","In Isolation",4,6,4,5
+"613","M_46","metaphor","conventional","The guests danced above the city","In Isolation",4,6,6,5
+"614","M_47","metaphor","conventional","The kitten purred in the sunlight","In Isolation",6,7,5,6
+"615","M_48","metaphor","conventional","Her baby squealed during the long flight","In Isolation",5,6,4,5
+"616","M_49","metaphor","conventional","The poodle yelped in the rain","In Isolation",5,6,2,5
+"617","M_50","metaphor","conventional","The horses galloped across the plain","In Isolation",6,7,5,5
+"618","M_51","metaphor","conventional","The guards patrolled the coastline","In Isolation",6,7,3,5
+"619","M_52","metaphor","conventional","The birds lurked over the desert","In Isolation",4,6,5,5
+"620","M_53","metaphor","conventional","The beggar limped through the gate","In Isolation",3,7,3,5
+"621","M_54","metaphor","conventional","The cook murmured to the dieter","In Isolation",3,6,4,3
+"622","M_55","metaphor","anomalous","The trade swarmed through the window","In Isolation",3,6,5,3
+"623","M_56","metaphor","anomalous","His shot stumbled over an obstacle","In Isolation",3,6,5,4
+"624","M_57","metaphor","anomalous","The streak roamed the empty prairies","In Isolation",3,6,5,3
+"625","M_58","metaphor","anomalous","The bean shivered in the cave","In Isolation",2,6,4,2
+"626","M_59","metaphor","anomalous","The holes knelt before the king","In Isolation",1,1,5,3
+"627","M_60","metaphor","anomalous","The question waded into dark waters","In Isolation",3,6,6,4
+"628","M_61","metaphor","anomalous","His store whirred in the heat","In Isolation",4,6,5,3
+"629","M_62","metaphor","anomalous","The suites snarled at the gardener","In Isolation",2,6,6,4
+"630","M_63","metaphor","anomalous","The suction slipped into the room","In Isolation",2,6,4,2
+"631","M_64","metaphor","anomalous","The data whistled at the customer","In Isolation",1,2,5,3
+"632","M_65","metaphor","anomalous","The file cradled the child","In Isolation",2,5,6,2
+"633","M_66","metaphor","anomalous","The shrine slithered to the neighbours","In Isolation",1,2,6,4
+"634","M_67","metaphor","anomalous","The nostrils giggled at the programmer","In Isolation",2,2,5,3
+"635","M_68","metaphor","anomalous","The awards sang in the streets","In Isolation",2,4,5,4
+"636","M_69","metaphor","anomalous","The vein slept on the meadow","In Isolation",2,2,5,3
+"637","M_70","metaphor","anomalous","The hat grumbled at the darkening sky","In Isolation",3,6,5,3
+"638","M_71","metaphor","anomalous","His vines roared amongst the crowd","In Isolation",2,6,6,3
+"639","M_72","metaphor","anomalous","The phone embraced the diver","In Isolation",1,2,5,2
+"640","M_73","metaphor","anomalous","The print clawed at his chest","In Isolation",1,6,6,4
+"641","M_74","metaphor","anomalous","The field grunted at the narrow parking space","In Isolation",3,6,4,3
+"642","M_75","metaphor","anomalous","The resort fluttered through the air","In Isolation",4,6,5,2
+"643","M_76","metaphor","anomalous","The plank scurried through the forest","In Isolation",3,6,4,4
+"644","M_77","metaphor","anomalous","The cards paraded all over the town","In Isolation",3,6,5,5
+"645","M_78","metaphor","anomalous","The bus drank the dew","In Isolation",1,1,6,4
+"646","M_79","metaphor","anomalous","The portion sputtered to a halt","In Isolation",2,6,5,3
+"647","M_80","metaphor","anomalous","The pump sobbed in the dark","In Isolation",2,6,6,3
+"648","M_81","metaphor","anomalous","The clarity gnawed at the wood","In Isolation",2,3,5,2
+"649","V_01","verbing","conventional","We wanted a museum to keep the artifacts","In Isolation",4,7,3,4.5
+"650","V_02","verbing","conventional","She had a folder to file the reports","In Isolation",5,7,3,4
+"651","V_03","verbing","conventional","He wanted a motorbike to drive his fiancé","In Isolation",3,4,2,5
+"652","V_04","verbing","conventional","She had a wardrobe to hide the gifts","In Isolation",5,6,5,4
+"653","V_05","verbing","conventional","We had a cupboard to store our sweets","In Isolation",3,7,3,4
+"654","V_06","verbing","conventional","They used a steamship to carry the wood","In Isolation",3,7,3,4
+"655","V_07","verbing","conventional","We used a magnet to attach our notes","In Isolation",6,7,2,4
+"656","V_08","verbing","conventional","We tried an alphabet to spell our words","In Isolation",3,5,3,2
+"657","V_09","verbing","conventional","I had a lantern to light the path","In Isolation",5,7,5,4.5
+"658","V_10","verbing","conventional","They planned a highway to connect the region","In Isolation",5,7,4,4
+"659","V_11","verbing","conventional","He wanted a guitar to play the tune","In Isolation",4,6,3,5
+"660","V_12","verbing","conventional","She used a spatula to flip the pancakes","In Isolation",6,7,2,4.5
+"661","V_13","verbing","conventional","He offered his glove to cover her hand","In Isolation",4,7,5,4
+"662","V_14","verbing","conventional","She prepared a scarecrow to frighten the birds","In Isolation",5,7,3,4
+"663","V_15","verbing","conventional","We wanted a trophy to celebrate our victories","In Isolation",6,7,3,4
+"664","V_16","verbing","conventional","You used a banjo to perform your songs","In Isolation",3,7,4,4.5
+"665","V_17","verbing","conventional","I started a gallery to exhibit the portraits","In Isolation",5,7,5,4.5
+"666","V_18","verbing","conventional","He preferred the attic to store the boxes","In Isolation",4,6,4,4
+"667","V_19","verbing","conventional","They chose a blacksmith to shape the metal","In Isolation",4,7,5,4.5
+"668","V_20","verbing","conventional","He used the whiskey to spike his coffee","In Isolation",5,7,5,5.5
+"669","V_21","verbing","conventional","They wanted a theatre to perform their arguments","In Isolation",3,7,3,5
+"670","V_22","verbing","conventional","You wanted a bouquet to carry the flowers","In Isolation",4,6,3,3
+"671","V_23","verbing","conventional","You had a scooter to drive your friends","In Isolation",3,6,2,4
+"672","V_24","verbing","conventional","He tried an equation to solve the problem","In Isolation",4,6,4,4
+"673","V_25","verbing","conventional","I preferred a paintbrush to soften the contours","In Isolation",3,6,6,4.5
+"674","V_26","verbing","conventional","They started a dossier to compile the information","In Isolation",4,6,3,4
+"675","V_27","verbing","conventional","He needed a napkin to wipe the wine","In Isolation",6,7,2,4.5
+"676","V_28","verbing","anomalous","I needed else encyclopedia the term","In Isolation",1,1,2,1
+"677","V_29","verbing","anomalous","They planned if anniversary the event","In Isolation",1,2,2,1
+"678","V_30","verbing","anomalous","She used yet flask the liquor","In Isolation",1,2,3,1
+"679","V_31","verbing","anomalous","They had or elevator the tourists","In Isolation",1,1,2,1
+"680","V_32","verbing","anomalous","We needed if banker the deal","In Isolation",1,2,2,1
+"681","V_33","verbing","anomalous","I tried very headlamp the cave","In Isolation",1,1,2,1.5
+"682","V_34","verbing","anomalous","You used and logic the pieces","In Isolation",1,2,2,1
+"683","V_35","verbing","anomalous","He needed yet politician the crowd","In Isolation",1,1,3,1
+"684","V_36","verbing","anomalous","She wanted or tulip the hole","In Isolation",1,1,2,1
+"685","V_37","verbing","anomalous","I started so album the photos","In Isolation",1,2,2,1
+"686","V_38","verbing","anomalous","They prepared and barn the cows","In Isolation",1,1,3,1.5
+"687","V_39","verbing","anomalous","We used or pantry the apples","In Isolation",1,1,2,1
+"688","V_40","verbing","anomalous","They offered or artisan the sculpture","In Isolation",1,3,3,1.5
+"689","V_41","verbing","anomalous","You offered else tissue the stain","In Isolation",1,1,2,1
+"690","V_42","verbing","anomalous","They used else tanker the oil","In Isolation",1,1,2,1
+"691","V_43","verbing","anomalous","He chose yet admiral the fleet","In Isolation",1,2,3,2
+"692","V_44","verbing","anomalous","She sought very poet a sonnet","In Isolation",3,6,5,1.5
+"693","V_45","verbing","anomalous","We had and greenhouse the tomatoes","In Isolation",1,1,2,1
+"694","V_46","verbing","anomalous","You offered ever sweater the boy","In Isolation",1,1,2,1.5
+"695","V_47","verbing","anomalous","I needed if whiteboard the ideas","In Isolation",1,2,2,1
+"696","V_48","verbing","anomalous","You used so cellar the wine","In Isolation",1,1,3,2
+"697","V_49","verbing","anomalous","She tried very banana the shake","In Isolation",1,1,2,1
+"698","V_50","verbing","anomalous","She needed and paprika the dish","In Isolation",1,2,2,1
+"699","V_51","verbing","anomalous","He used ever chili his stir-fry","In Isolation",1,1,2,1
+"700","V_52","verbing","anomalous","They demanded so seatbelt their child","In Isolation",1,1,2,1
+"701","V_53","verbing","anomalous","I wanted and tomato the speaker","In Isolation",1,1,2,1
+"702","V_54","verbing","anomalous","She chose very interval the exercises","In Isolation",1,3,2,1.5
+"703","V_55","verbing","creative","She started to portfolio her drawings","In Isolation",1,1,2,4.5
+"704","V_56","verbing","creative","He wanted to plutonium his enemies","In Isolation",1,5,3,3
+"705","V_57","verbing","creative","I needed to lemon the tea","In Isolation",1,2,3,1
+"706","V_58","verbing","creative","She offered to raincoat the child","In Isolation",3,5,3,2
+"707","V_59","verbing","creative","She chose to colonel the troops","In Isolation",2,5,4,3
+"708","V_60","verbing","creative","I tried to nutmeg the curry","In Isolation",2,3,3,1
+"709","V_61","verbing","creative","He chose to porch the package","In Isolation",1,1,3,2
+"710","V_62","verbing","creative","We prepared to flashlight the creatures","In Isolation",1,2,4,3
+"711","V_63","verbing","creative","He needed to chef this dinner","In Isolation",2,2,2,2
+"712","V_64","verbing","creative","We needed to framework the discussion","In Isolation",3,6,3,4.5
+"713","V_65","verbing","creative","I used to protein my meals","In Isolation",1,1,2,1.5
+"714","V_66","verbing","creative","They needed to lighthouse the coast","In Isolation",1,2,3,2
+"715","V_67","verbing","creative","They chose to hostage the employees","In Isolation",1,5,3,4
+"716","V_68","verbing","creative","You needed to toolbox the equipment","In Isolation",2,2,2,1
+"717","V_69","verbing","creative","She chose to blizzard the earth","In Isolation",1,1,5,2
+"718","V_70","verbing","creative","They requested to limousine the official","In Isolation",1,2,3,2
+"719","V_71","verbing","creative","They had to snowmobile the visitors","In Isolation",3,5,4,3
+"720","V_72","verbing","creative","They needed to ambulance the wounded","In Isolation",2,6,2,3.5
+"721","V_73","verbing","creative","We preferred to cinema the movie","In Isolation",1,2,2,2
+"722","V_74","verbing","creative","We chose to postcard the photo","In Isolation",4,6,4,2.5
+"723","V_75","verbing","creative","She offered to empathy her friend","In Isolation",2,2,2,1
+"724","V_76","verbing","creative","We started to timeline our future","In Isolation",3,5,3,4
+"725","V_77","verbing","creative","He used to skillet the onions","In Isolation",2,6,3,3
+"726","V_78","verbing","creative","We began to dictionary our secret language","In Isolation",3,6,5,4
+"727","V_79","verbing","creative","You started to horizon the landscape","In Isolation",1,3,2,2.5
+"728","V_80","verbing","creative","You used to thermos your coffee","In Isolation",1,2,3,2.5
+"729","V_81","verbing","creative","He wanted to goldsmith a bracelet","In Isolation",2,4,3,2.5
+"730","M_01","metaphor","conventional","The dog barked at the man","In Isolation",7,7,2,4
+"731","M_02","metaphor","conventional","The prince kissed her lips","In Isolation",5,7,5,4.5
+"732","M_03","metaphor","conventional","The student snored on the desk","In Isolation",5,7,2,4.5
+"733","M_04","metaphor","conventional","His wife moaned for a massage","In Isolation",3,6,3,4.5
+"734","M_05","metaphor","conventional","The car screeched to a stop","In Isolation",5,7,3,6
+"735","M_06","metaphor","conventional","The bear lumbered towards town","In Isolation",5,7,4,4.5
+"736","M_07","metaphor","conventional","Her bird chirped at the fresh breeze","In Isolation",5,6,5,4.5
+"737","M_08","metaphor","conventional","His son shrieked at the scalding water","In Isolation",5,7,5,4.5
+"738","M_09","metaphor","conventional","His voice stuttered on the big stage","In Isolation",5,7,4,5
+"739","M_10","metaphor","conventional","Her keys clattered to the floor","In Isolation",5,6,3,6
+"740","M_11","metaphor","conventional","The bird swallowed the fish","In Isolation",2,1,4,4
+"741","M_12","metaphor","conventional","The boys wooed the girl","In Isolation",5,6,5,5
+"742","M_13","metaphor","conventional","The lady hissed at the fakes","In Isolation",4,7,5,5.5
+"743","M_14","metaphor","conventional","His wife wailed at the sudden stop","In Isolation",5,7,4,4.5
+"744","M_15","metaphor","conventional","The reporters clamoured at the voters","In Isolation",4,6,5,5
+"745","M_16","metaphor","conventional","The applicant mumbled to the manager","In Isolation",5,6,3,4.5
+"746","M_17","metaphor","conventional","The puppy whimpered in the shadows","In Isolation",5,6,5,6
+"747","M_18","metaphor","conventional","Her legs wobbled at the sight","In Isolation",5,6,4,4.5
+"748","M_19","metaphor","conventional","Their boat sank within days","In Isolation",5,6,3,4.5
+"749","M_20","metaphor","conventional","Her patient howled under the strain","In Isolation",3,6,5,5
+"750","M_21","metaphor","conventional","The pigeons cooed to the old man","In Isolation",5,7,4,5
+"751","M_22","metaphor","conventional","The cops chased the woman","In Isolation",6,7,2,4
+"752","M_23","metaphor","conventional","His men chuckled at the cute note","In Isolation",4,6,3,4
+"753","M_24","metaphor","conventional","The army marched across the land","In Isolation",6,7,3,4.5
+"754","M_25","metaphor","conventional","The driver napped in the shade","In Isolation",5,7,3,4
+"755","M_26","metaphor","conventional","The ants crawled across the wood","In Isolation",3,7,2,4
+"756","M_27","metaphor","conventional","The woman gasped from the pain","In Isolation",5,7,5,5
+"757","M_28","metaphor","anomalous","The burger serenaded the lovers","In Isolation",2,4,3,6
+"758","M_29","metaphor","anomalous","The terrace vomited ash","In Isolation",1,2,6,4.5
+"759","M_30","metaphor","anomalous","The debris groaned at the new guests","In Isolation",3,6,5,4.5
+"760","M_31","metaphor","anomalous","The procedures whispered to the man","In Isolation",2,6,5,5
+"761","M_32","metaphor","anomalous","The ray laughed at the poor","In Isolation",3,6,5,3.5
+"762","M_33","metaphor","anomalous","The bank leaped into her ear","In Isolation",1,1,5,3
+"763","M_34","metaphor","anomalous","His button yowled at the spice","In Isolation",1,1,4,3.5
+"764","M_35","metaphor","anomalous","The supper wept over the pollution","In Isolation",1,2,5,4.5
+"765","M_36","metaphor","anomalous","The gates chanted to the surfer","In Isolation",1,1,5,4
+"766","M_37","metaphor","anomalous","The orders tiptoed through the house","In Isolation",3,6,5,4
+"767","M_38","metaphor","anomalous","The valve devoured the crop","In Isolation",1,1,6,3.5
+"768","M_39","metaphor","anomalous","The souvenir knocked on the window","In Isolation",2,4,3,4
+"769","M_40","metaphor","anomalous","The phones whined for water","In Isolation",1,3,3,3
+"770","M_41","metaphor","anomalous","The mountains tugged at her sleeve","In Isolation",3,6,6,4.5
+"771","M_42","metaphor","anomalous","The haven sighed at the sad scene","In Isolation",2,6,6,3.5
+"772","M_43","metaphor","anomalous","The jackpot growled at the fishing vessel","In Isolation",2,3,5,3
+"773","M_44","metaphor","anomalous","Her bypass punched her husband","In Isolation",1,1,6,2
+"774","M_45","metaphor","anomalous","The suitcase dripped from the windows","In Isolation",3,2,5,3.5
+"775","M_46","metaphor","anomalous","The books danced above the city","In Isolation",2,5,6,5
+"776","M_47","metaphor","anomalous","The tickets purred in the sunlight","In Isolation",2,1,5,4.5
+"777","M_48","metaphor","anomalous","Her rice squealed during the long flight","In Isolation",2,4,6,3
+"778","M_49","metaphor","anomalous","The dessert yelped in the rain","In Isolation",1,1,4,5
+"779","M_50","metaphor","anomalous","The levels galloped across the plain","In Isolation",3,6,6,3.5
+"780","M_51","metaphor","anomalous","The tapes patrolled the coastline","In Isolation",3,6,5,5
+"781","M_52","metaphor","anomalous","The copy lurked over the desert","In Isolation",2,6,5,3.5
+"782","M_53","metaphor","anomalous","The ranch limped through the gate","In Isolation",3,6,5,4
+"783","M_54","metaphor","anomalous","The rags murmured to the dieter","In Isolation",1,1,5,3
+"784","M_55","metaphor","creative","The noise swarmed through the window","In Isolation",4,6,4,6
+"785","M_56","metaphor","creative","His mind stumbled over an obstacle","In Isolation",4,6,5,6
+"786","M_57","metaphor","creative","The hunger roamed the empty prairies","In Isolation",3,7,6,5.5
+"787","M_58","metaphor","creative","The echo shivered in the cave","In Isolation",3,6,5,5
+"788","M_59","metaphor","creative","The gifts knelt before the king","In Isolation",1,1,6,6
+"789","M_60","metaphor","creative","The business waded into dark waters","In Isolation",3,6,6,4.5
+"790","M_61","metaphor","creative","His brain whirred in the heat","In Isolation",5,6,6,5
+"791","M_62","metaphor","creative","The thorns snarled at the gardener","In Isolation",4,7,6,6
+"792","M_63","metaphor","creative","The sadness slipped into the room","In Isolation",4,7,5,6
+"793","M_64","metaphor","creative","The sale whistled at the customer","In Isolation",2,3,4,6
+"794","M_65","metaphor","creative","The moon cradled the child","In Isolation",3,6,6,6
+"795","M_66","metaphor","creative","The rumour slithered to the neighbours","In Isolation",3,6,5,6
+"796","M_67","metaphor","creative","The warnings giggled at the programmer","In Isolation",2,1,5,4
+"797","M_68","metaphor","creative","The sirens sang in the streets","In Isolation",5,7,6,6
+"798","M_69","metaphor","creative","The mist slept on the meadow","In Isolation",4,6,6,6
+"799","M_70","metaphor","creative","The sun grumbled at the darkening sky","In Isolation",4,6,5,6.5
+"800","M_71","metaphor","creative","His curls roared amongst the crowd","In Isolation",3,5,6,5.5
+"801","M_72","metaphor","creative","The water embraced the diver","In Isolation",3,6,6,7
+"802","M_73","metaphor","creative","The panic clawed at his chest","In Isolation",3,6,6,6.5
+"803","M_74","metaphor","creative","The truck grunted at the narrow parking space","In Isolation",5,6,3,6
+"804","M_75","metaphor","creative","The melody fluttered through the air","In Isolation",5,6,6,7
+"805","M_76","metaphor","creative","The brook scurried through the forest","In Isolation",5,7,5,5
+"806","M_77","metaphor","creative","The stars paraded all over the town","In Isolation",4,6,6,5.5
+"807","M_78","metaphor","creative","The sun drank the dew","In Isolation",2,5,6,4.5
+"808","M_79","metaphor","creative","The chatter sputtered to a halt","In Isolation",4,6,5,5.5
+"809","M_80","metaphor","creative","The toys sobbed in the dark","In Isolation",2,6,5,5.5
+"810","M_81","metaphor","creative","The neglect gnawed at the wood","In Isolation",2,6,5,5
+"811","V_01","verbing","anomalous","We wanted very museum the artifacts","In Isolation",1,2,2,1
+"812","V_02","verbing","anomalous","She had if folder the reports","In Isolation",1,1,2,1
+"813","V_03","verbing","anomalous","He wanted if motorbike his fiancé","In Isolation",1,1,2,1
+"814","V_04","verbing","anomalous","She had or wardrobe the gifts","In Isolation",1,1,2,1
+"815","V_05","verbing","anomalous","We had so cupboard our sweets","In Isolation",1,1,2,1
+"816","V_06","verbing","anomalous","They used so steamship the wood","In Isolation",1,1,2,1.5
+"817","V_07","verbing","anomalous","We used if magnet our notes","In Isolation",1,1,2,1
+"818","V_08","verbing","anomalous","We tried very alphabet our words","In Isolation",1,1,2,1
+"819","V_09","verbing","anomalous","I had if lantern the path","In Isolation",1,1,3,1
+"820","V_10","verbing","anomalous","They planned ever highway the region","In Isolation",1,1,3,1
+"821","V_11","verbing","anomalous","He wanted else guitar the tune","In Isolation",1,1,2,1
+"822","V_12","verbing","anomalous","She used if spatula the pancakes","In Isolation",1,1,2,1
+"823","V_13","verbing","anomalous","He offered ever glove her hand","In Isolation",1,2,3,1
+"824","V_14","verbing","anomalous","She prepared very scarecrow the birds","In Isolation",1,1,2,1
+"825","V_15","verbing","anomalous","We wanted else trophy our victories","In Isolation",1,2,2,1
+"826","V_16","verbing","anomalous","You used so banjo your songs","In Isolation",1,2,3,1
+"827","V_17","verbing","anomalous","I started yet gallery the portraits","In Isolation",1,1,2,1
+"828","V_18","verbing","anomalous","He preferred yet attic the boxes","In Isolation",1,1,2,1
+"829","V_19","verbing","anomalous","They chose else blacksmith the metal","In Isolation",1,1,2,1
+"830","V_20","verbing","anomalous","He used and whiskey his coffee","In Isolation",1,1,2,2
+"831","V_21","verbing","anomalous","They wanted so theatre their arguments","In Isolation",1,1,4,1
+"832","V_22","verbing","anomalous","You wanted yet bouquet the flowers","In Isolation",1,2,2,1
+"833","V_23","verbing","anomalous","You had ever scooter your friends","In Isolation",1,1,2,1
+"834","V_24","verbing","anomalous","He tried ever equation the problem","In Isolation",1,1,2,1
+"835","V_25","verbing","anomalous","I preferred ever paintbrush the contours","In Isolation",1,1,3,2
+"836","V_26","verbing","anomalous","They started ever dossier the information","In Isolation",1,1,2,1.5
+"837","V_27","verbing","anomalous","He needed or napkin the wine","In Isolation",1,1,2,1
+"838","V_28","verbing","creative","I needed to encyclopedia the term","In Isolation",1,2,3,3
+"839","V_29","verbing","creative","They planned to anniversary the event","In Isolation",2,2,2,2
+"840","V_30","verbing","creative","She used to flask the liquor","In Isolation",3,5,5,2
+"841","V_31","verbing","creative","They had to elevator the tourists","In Isolation",1,2,2,2
+"842","V_32","verbing","creative","We needed to banker the deal","In Isolation",2,5,4,2.5
+"843","V_33","verbing","creative","I tried to headlamp the cave","In Isolation",1,1,2,2
+"844","V_34","verbing","creative","You used to logic the pieces","In Isolation",2,5,3,1.5
+"845","V_35","verbing","creative","He needed to politician the crowd","In Isolation",1,1,2,2
+"846","V_36","verbing","creative","She wanted to tulip the hole","In Isolation",1,1,2,2
+"847","V_37","verbing","creative","I started to album the photos","In Isolation",1,2,2,2.5
+"848","V_38","verbing","creative","They prepared to barn the cows","In Isolation",1,6,4,2
+"849","V_39","verbing","creative","We used to pantry the apples","In Isolation",2,5,5,2
+"850","V_40","verbing","creative","They offered to artisan the sculpture","In Isolation",1,2,3,3.5
+"851","V_41","verbing","creative","You offered to tissue the stain","In Isolation",2,4,3,2
+"852","V_42","verbing","creative","They used to tanker the oil","In Isolation",2,5,4,3.5
+"853","V_43","verbing","creative","He chose to admiral the fleet","In Isolation",1,5,3,2.5
+"854","V_44","verbing","creative","She sought to poet a sonnet","In Isolation",3,6,6,2.5
+"855","V_45","verbing","creative","We had to greenhouse the tomatoes","In Isolation",2,2,3,3.5
+"856","V_46","verbing","creative","You offered to sweater the boy","In Isolation",1,1,2,1.5
+"857","V_47","verbing","creative","I needed to whiteboard the ideas","In Isolation",4,6,5,3
+"858","V_48","verbing","creative","You used to cellar the wine","In Isolation",3,6,5,2
+"859","V_49","verbing","creative","She tried to banana the shake","In Isolation",1,1,2,1
+"860","V_50","verbing","creative","She needed to paprika the dish","In Isolation",1,1,2,2.5
+"861","V_51","verbing","creative","He used to chili his stir-fry","In Isolation",1,1,2,2
+"862","V_52","verbing","creative","They demanded to seatbelt their child","In Isolation",5,7,3,3.5
+"863","V_53","verbing","creative","I wanted to tomato the speaker","In Isolation",1,1,2,1.5
+"864","V_54","verbing","creative","She chose to interval the exercises","In Isolation",3,5,5,3
+"865","V_55","verbing","conventional","She started a portfolio to gather her drawings","In Isolation",5,7,4,5
+"866","V_56","verbing","conventional","He wanted the plutonium to strike his enemies","In Isolation",3,7,6,4.5
+"867","V_57","verbing","conventional","I needed a lemon to flavour the tea","In Isolation",3,6,3,5
+"868","V_58","verbing","conventional","She offered her raincoat to protect the child","In Isolation",5,7,5,5
+"869","V_59","verbing","conventional","She chose a colonel to lead the troops","In Isolation",5,6,5,4
+"870","V_60","verbing","conventional","I tried some nutmeg to save the curry","In Isolation",3,6,4,3
+"871","V_61","verbing","conventional","He chose the porch to deposit the package","In Isolation",3,6,5,5
+"872","V_62","verbing","conventional","We prepared a flashlight to blind the creatures","In Isolation",3,6,6,5
+"873","V_63","verbing","conventional","He needed a chef to cook this dinner","In Isolation",6,7,3,4
+"874","V_64","verbing","conventional","We needed a framework to structure the discussion","In Isolation",4,7,3,4.5
+"875","V_65","verbing","conventional","I used the protein to supplement my meals","In Isolation",5,7,3,4
+"876","V_66","verbing","conventional","They needed a lighthouse to mark the coast","In Isolation",4,7,5,3.5
+"877","V_67","verbing","conventional","They chose a hostage to represent the employees","In Isolation",2,6,3,4.5
+"878","V_68","verbing","conventional","You needed a toolbox to organize the equipment","In Isolation",4,7,3,3.5
+"879","V_69","verbing","conventional","She chose a blizzard to plague the earth","In Isolation",2,6,6,5
+"880","V_70","verbing","conventional","They requested a limousine to transport the official","In Isolation",4,7,5,4.5
+"881","V_71","verbing","conventional","They had a snowmobile to transport the visitors","In Isolation",5,7,3,4
+"882","V_72","verbing","conventional","They needed an ambulance to carry the wounded","In Isolation",6,7,3,5
+"883","V_73","verbing","conventional","We preferred the cinema to watch the movie","In Isolation",5,6,3,5.5
+"884","V_74","verbing","conventional","We chose a postcard to send the photo","In Isolation",5,7,3,5
+"885","V_75","verbing","conventional","She offered her empathy to comfort her friend","In Isolation",4,7,5,5
+"886","V_76","verbing","conventional","We started a timeline to plan our future","In Isolation",5,7,5,6
+"887","V_77","verbing","conventional","He used a skillet to fry the onions","In Isolation",5,7,2,4
+"888","V_78","verbing","conventional","We began a dictionary to record our secret language","In Isolation",3,7,6,4.5
+"889","V_79","verbing","conventional","You started the horizon to frame the landscape","In Isolation",1,2,5,2.5
+"890","V_80","verbing","conventional","You used a thermos to keep your coffee","In Isolation",6,7,3,2.5
+"891","V_81","verbing","conventional","He wanted a goldsmith to make a bracelet","In Isolation",5,7,4,4.5
+"892","M_01","metaphor","anomalous","The step barked at the man","In Isolation",3,6,3,2.5
+"893","M_02","metaphor","anomalous","The desk kissed her lips","In Isolation",2,5,6,4
+"894","M_03","metaphor","anomalous","The pipeline snored on the desk","In Isolation",3,3,5,3
+"895","M_04","metaphor","anomalous","His room moaned for a massage","In Isolation",2,5,5,3
+"896","M_05","metaphor","anomalous","The king screeched to a stop","In Isolation",3,7,5,3.5
+"897","M_06","metaphor","anomalous","The plan lumbered towards town","In Isolation",3,6,5,3
+"898","M_07","metaphor","anomalous","Her drink chirped at the fresh breeze","In Isolation",2,3,5,3.5
+"899","M_08","metaphor","anomalous","His drug shrieked at the scalding water","In Isolation",1,1,6,3.5
+"900","M_09","metaphor","anomalous","His road stuttered on the big stage","In Isolation",2,5,5,2
+"901","M_10","metaphor","anomalous","Her beach clattered to the floor","In Isolation",2,2,4,1
+"902","M_11","metaphor","anomalous","The visa swallowed the fish","In Isolation",1,1,5,2
+"903","M_12","metaphor","anomalous","The spread wooed the girl","In Isolation",2,3,5,4.5
+"904","M_13","metaphor","anomalous","The cabin hissed at the fakes","In Isolation",2,5,4,3
+"905","M_14","metaphor","anomalous","His deals wailed at the sudden stop","In Isolation",1,2,5,4.5
+"906","M_15","metaphor","anomalous","The turnips clamoured at the voters","In Isolation",1,2,3,2.5
+"907","M_16","metaphor","anomalous","The vacuum mumbled to the manager","In Isolation",2,3,5,4
+"908","M_17","metaphor","anomalous","The stores whimpered in the shadows","In Isolation",2,6,6,4
+"909","M_18","metaphor","anomalous","Her waste wobbled at the sight","In Isolation",1,4,5,2
+"910","M_19","metaphor","anomalous","Their stop sank within days","In Isolation",2,2,5,2
+"911","M_20","metaphor","anomalous","Her painting howled under the strain","In Isolation",3,6,6,4
+"912","M_21","metaphor","anomalous","The minutes cooed to the old man","In Isolation",3,6,6,4.5
+"913","M_22","metaphor","anomalous","The sort chased the woman","In Isolation",1,2,4,1.5
+"914","M_23","metaphor","anomalous","His city chuckled at the cute note","In Isolation",2,5,5,3.5
+"915","M_24","metaphor","anomalous","The toast marched across the land","In Isolation",1,1,5,2
+"916","M_25","metaphor","anomalous","The jacket napped in the shade","In Isolation",3,6,5,3
+"917","M_26","metaphor","anomalous","The hotels crawled across the wood","In Isolation",2,5,5,1.5
+"918","M_27","metaphor","anomalous","The pound gasped from the pain","In Isolation",3,6,5,3
+"919","M_28","metaphor","creative","The sunset serenaded the lovers","In Isolation",5,7,6,6.5
+"920","M_29","metaphor","creative","The volcano vomited ash","In Isolation",2,6,6,5.5
+"921","M_30","metaphor","creative","The tavern groaned at the new guests","In Isolation",4,6,6,5
+"922","M_31","metaphor","creative","The cigarettes whispered to the man","In Isolation",2,5,6,6
+"923","M_32","metaphor","creative","The law laughed at the poor","In Isolation",4,6,5,6
+"924","M_33","metaphor","creative","The song leaped into her ear","In Isolation",3,6,6,5.5
+"925","M_34","metaphor","creative","His tongue yowled at the spice","In Isolation",1,6,5,5
+"926","M_35","metaphor","creative","The forest wept over the pollution","In Isolation",3,6,6,5.5
+"927","M_36","metaphor","creative","The waves chanted to the surfer","In Isolation",2,3,6,5
+"928","M_37","metaphor","creative","The sounds tiptoed through the house","In Isolation",5,7,5,5
+"929","M_38","metaphor","creative","The frost devoured the crop","In Isolation",3,6,6,6
+"930","M_39","metaphor","creative","The sunlight knocked on the window","In Isolation",6,7,5,4.5
+"931","M_40","metaphor","creative","The fields whined for water","In Isolation",3,6,6,5
+"932","M_41","metaphor","creative","The questions tugged at her sleeve","In Isolation",3,6,5,5
+"933","M_42","metaphor","creative","The house sighed at the sad scene","In Isolation",3,6,5,4.5
+"934","M_43","metaphor","creative","The cruiser growled at the fishing vessel","In Isolation",4,6,5,4.5
+"935","M_44","metaphor","creative","Her glance punched her husband","In Isolation",5,6,6,5.5
+"936","M_45","metaphor","creative","The laughter dripped from the windows","In Isolation",4,6,5,5.5
+"937","M_46","metaphor","creative","The stars danced above the city","In Isolation",5,7,6,6
+"938","M_47","metaphor","creative","The flowers purred in the sunlight","In Isolation",3,3,6,5
+"939","M_48","metaphor","creative","Her knee squealed during the long flight","In Isolation",4,6,3,3.5
+"940","M_49","metaphor","creative","The leather yelped in the rain","In Isolation",2,4,5,4
+"941","M_50","metaphor","creative","The clouds galloped across the plain","In Isolation",3,6,6,5.5
+"942","M_51","metaphor","creative","The waves patrolled the coastline","In Isolation",5,6,6,6
+"943","M_52","metaphor","creative","The moon lurked over the desert","In Isolation",4,7,6,6
+"944","M_53","metaphor","creative","The wagon limped through the gate","In Isolation",4,6,4,5
+"945","M_54","metaphor","creative","The pies murmured to the dieter","In Isolation",1,2,4,5
+"946","M_55","metaphor","conventional","The wasps swarmed through the window","In Isolation",6,7,3,5
+"947","M_56","metaphor","conventional","His legs stumbled over an obstacle","In Isolation",5,7,3,4
+"948","M_57","metaphor","conventional","The bison roamed the empty prairies","In Isolation",5,7,4,5.5
+"949","M_58","metaphor","conventional","The hiker shivered in the cave","In Isolation",5,7,3,4.5
+"950","M_59","metaphor","conventional","The envoy knelt before the king","In Isolation",3,7,6,4.5
+"951","M_60","metaphor","conventional","The swimmers waded into dark waters","In Isolation",4,7,5,5
+"952","M_61","metaphor","conventional","His fan whirred in the heat","In Isolation",5,7,5,5
+"953","M_62","metaphor","conventional","The neighbour snarled at the gardener","In Isolation",5,7,5,5
+"954","M_63","metaphor","conventional","The servant slipped into the room","In Isolation",5,7,3,5.5
+"955","M_64","metaphor","conventional","The clerk whistled at the customer","In Isolation",5,7,3,4.5
+"956","M_65","metaphor","conventional","The dad cradled the child","In Isolation",5,7,5,6
+"957","M_66","metaphor","conventional","The snake slithered to the neighbours","In Isolation",4,6,4,4
+"958","M_67","metaphor","conventional","The trainees giggled at the programmer","In Isolation",5,7,4,5
+"959","M_68","metaphor","conventional","The busker sang in the streets","In Isolation",5,7,3,4
+"960","M_69","metaphor","conventional","The sheep slept on the meadow","In Isolation",7,7,2,5
+"961","M_70","metaphor","conventional","The man grumbled at the darkening sky","In Isolation",5,7,5,5.5
+"962","M_71","metaphor","conventional","His voice roared amongst the crowd","In Isolation",6,7,6,6
+"963","M_72","metaphor","conventional","The coach embraced the diver","In Isolation",4,6,5,3.5
+"964","M_73","metaphor","conventional","The tiger clawed at his chest","In Isolation",4,6,6,4
+"965","M_74","metaphor","conventional","The driver grunted at the narrow parking space","In Isolation",4,6,3,5
+"966","M_75","metaphor","conventional","The leaves fluttered through the air","In Isolation",6,7,5,5.5
+"967","M_76","metaphor","conventional","The squirrel scurried through the forest","In Isolation",6,7,3,5
+"968","M_77","metaphor","conventional","The troops paraded all over the town","In Isolation",5,7,3,4
+"969","M_78","metaphor","conventional","The bees drank the dew","In Isolation",2,6,5,5
+"970","M_79","metaphor","conventional","The engine sputtered to a halt","In Isolation",5,6,5,5
+"971","M_80","metaphor","conventional","The child sobbed in the dark","In Isolation",5,7,3,4.5
+"972","M_81","metaphor","conventional","The rodents gnawed at the wood","In Isolation",5,7,3,4
