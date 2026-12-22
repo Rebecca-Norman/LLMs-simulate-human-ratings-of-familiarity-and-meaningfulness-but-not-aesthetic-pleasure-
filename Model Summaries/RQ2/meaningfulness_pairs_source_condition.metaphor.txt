@@ -1,0 +1,16 @@
+condition = anomalous:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM   -0.800 0.0555 720 -14.424 <0.0001
+
+condition = conventional:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM   -0.207 0.0555 720  -3.722  0.0002
+
+condition = creative:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM   -0.525 0.0555 720  -9.461 <0.0001
+
+Results are averaged over the levels of: context 
+Note: contrasts are still on the scale(3.41, 1.79) scale. Consider using
+      regrid() if you want contrasts of back-transformed estimates. 
+Degrees-of-freedom method: kenward-roger 

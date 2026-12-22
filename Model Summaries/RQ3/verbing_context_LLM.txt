@@ -1,0 +1,22 @@
+
+Call:
+lm(formula = pleasure ~ meaningfulness * familiarity, data = filter(dat, 
+    context == "In Context" & phenomenon == "verbing"))
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.5124 -0.7876 -0.1064  0.7886  2.8529 
+
+Coefficients:
+                           Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                 1.37257    0.45753   3.000  0.00299 ** 
+meaningfulness              0.60683    0.09180   6.610 2.48e-10 ***
+familiarity                 0.23460    0.23843   0.984  0.32615    
+meaningfulness:familiarity -0.06694    0.03752  -1.784  0.07565 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.039 on 239 degrees of freedom
+Multiple R-squared:  0.306,	Adjusted R-squared:  0.2972 
+F-statistic: 35.12 on 3 and 239 DF,  p-value: < 2.2e-16
+

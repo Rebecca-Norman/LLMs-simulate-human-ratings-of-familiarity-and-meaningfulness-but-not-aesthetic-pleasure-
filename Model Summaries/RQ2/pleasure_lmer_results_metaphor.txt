@@ -1,0 +1,58 @@
+Linear mixed model fit by REML. t-tests use Satterthwaite's method ['lmerModLmerTest']
+Formula: scale(rating) ~ norm_type * condition * context + (1 | item)
+   Data: filter(pleasure, phenomenon == "metaphor")
+
+REML criterion at convergence: 2226.5
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-3.8954 -0.5096  0.0442  0.6191  4.0945 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ item     (Intercept) 0.1909   0.4369  
+ Residual             0.4378   0.6617  
+Number of obs: 972, groups:  item, 243
+
+Fixed effects:
+                                                        Estimate Std. Error        df t value Pr(>|t|)    
+(Intercept)                                             -0.79545    0.08810 752.00837  -9.029  < 2e-16 ***
+norm_typeLLM                                             0.97516    0.10397 720.00000   9.379  < 2e-16 ***
+conditionconventional                                    0.91386    0.12460 752.00837   7.335 5.77e-13 ***
+conditioncreative                                        1.79429    0.12460 752.00837  14.401  < 2e-16 ***
+contextIn Isolation                                     -0.47922    0.10397 720.00000  -4.609 4.79e-06 ***
+norm_typeLLM:conditionconventional                      -1.32621    0.14704 720.00000  -9.019  < 2e-16 ***
+norm_typeLLM:conditioncreative                          -1.41537    0.14704 720.00000  -9.626  < 2e-16 ***
+norm_typeLLM:contextIn Isolation                         0.53494    0.14704 720.00000   3.638 0.000294 ***
+conditionconventional:contextIn Isolation                0.42350    0.14704 720.00000   2.880 0.004094 ** 
+conditioncreative:contextIn Isolation                   -0.16160    0.14704 720.00000  -1.099 0.272142    
+norm_typeLLM:conditionconventional:contextIn Isolation  -0.92501    0.20795 720.00000  -4.448 1.00e-05 ***
+norm_typeLLM:conditioncreative:contextIn Isolation       0.01672    0.20795 720.00000   0.080 0.935950    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+                      (Intr) nr_LLM cndtncn cndtncr cntxII nrm_typLLM:cndtncn nrm_typLLM:cndtncr n_LLM:II cndtncn:II
+norm_typLLM           -0.590                                                                                        
+cndtncnvntn           -0.707  0.417                                                                                 
+conditncrtv           -0.707  0.417  0.500                                                                          
+cntxtInIslt           -0.590  0.500  0.417   0.417                                                                  
+nrm_typLLM:cndtncn     0.417 -0.707 -0.590  -0.295  -0.354                                                          
+nrm_typLLM:cndtncr     0.417 -0.707 -0.295  -0.590  -0.354  0.500                                                   
+nrm_tLLM:II            0.417 -0.707 -0.295  -0.295  -0.707  0.500              0.500                                
+cndtncnv:II            0.417 -0.354 -0.590  -0.295  -0.707  0.500              0.250              0.500             
+cndtncrt:II            0.417 -0.354 -0.295  -0.590  -0.707  0.250              0.500              0.500    0.500    
+nrm_typLLM:cndtncn:II -0.295  0.500  0.417   0.209   0.500 -0.707             -0.354             -0.707   -0.707    
+nrm_typLLM:cndtncr:II -0.295  0.500  0.209   0.417   0.500 -0.354             -0.707             -0.707   -0.354    
+                      cndtncr:II nrm_typLLM:cndtncn:II
+norm_typLLM                                           
+cndtncnvntn                                           
+conditncrtv                                           
+cntxtInIslt                                           
+nrm_typLLM:cndtncn                                    
+nrm_typLLM:cndtncr                                    
+nrm_tLLM:II                                           
+cndtncnv:II                                           
+cndtncrt:II                                           
+nrm_typLLM:cndtncn:II -0.354                          
+nrm_typLLM:cndtncr:II -0.707      0.500               

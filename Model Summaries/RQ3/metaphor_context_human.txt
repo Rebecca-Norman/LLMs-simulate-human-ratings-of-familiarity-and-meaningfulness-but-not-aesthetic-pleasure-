@@ -1,0 +1,22 @@
+
+Call:
+lm(formula = pleasure_human ~ meaningfulness * familiarity, data = filter(dat, 
+    context == "In Context" & phenomenon == "metaphor"))
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-3.3454 -0.9448 -0.1451  0.8549  2.4677 
+
+Coefficients:
+                           Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                 0.67855    0.94113   0.721 0.471615    
+meaningfulness              0.57749    0.16474   3.505 0.000544 ***
+familiarity                 0.93097    0.33757   2.758 0.006268 ** 
+meaningfulness:familiarity -0.12177    0.05311  -2.293 0.022714 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.096 on 239 degrees of freedom
+Multiple R-squared:  0.1808,	Adjusted R-squared:  0.1705 
+F-statistic: 17.58 on 3 and 239 DF,  p-value: 2.403e-10
+

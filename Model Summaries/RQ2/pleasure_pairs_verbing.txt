@@ -1,0 +1,28 @@
+context = In Context, norm_type = human:
+ contrast                 estimate    SE  df t.ratio p.value
+ anomalous - conventional  -1.9690 0.104 850 -18.925 <0.0001
+ anomalous - creative      -1.0909 0.104 850 -10.485 <0.0001
+ conventional - creative    0.8781 0.104 850   8.439 <0.0001
+
+context = In Isolation, norm_type = human:
+ contrast                 estimate    SE  df t.ratio p.value
+ anomalous - conventional  -2.3237 0.104 850 -22.335 <0.0001
+ anomalous - creative      -0.9756 0.104 850  -9.377 <0.0001
+ conventional - creative    1.3481 0.104 850  12.958 <0.0001
+
+context = In Context, norm_type = LLM:
+ contrast                 estimate    SE  df t.ratio p.value
+ anomalous - conventional  -0.8337 0.104 850  -8.013 <0.0001
+ anomalous - creative      -0.9313 0.104 850  -8.951 <0.0001
+ conventional - creative   -0.0976 0.104 850  -0.938  0.3487
+
+context = In Isolation, norm_type = LLM:
+ contrast                 estimate    SE  df t.ratio p.value
+ anomalous - conventional  -0.9934 0.104 850  -9.548 <0.0001
+ anomalous - creative      -0.4346 0.104 850  -4.177 <0.0001
+ conventional - creative    0.5588 0.104 850   5.371 <0.0001
+
+Note: contrasts are still on the scale(3.2, 1.39) scale. Consider using
+      regrid() if you want contrasts of back-transformed estimates. 
+Degrees-of-freedom method: kenward-roger 
+P value adjustment: holm method for 3 tests 

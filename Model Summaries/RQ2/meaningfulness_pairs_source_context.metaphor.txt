@@ -1,0 +1,12 @@
+norm_type = human:
+ contrast                  estimate     SE  df t.ratio p.value
+ In Context - In Isolation -0.00229 0.0453 720  -0.051  0.9596
+
+norm_type = LLM:
+ contrast                  estimate     SE  df t.ratio p.value
+ In Context - In Isolation  0.59202 0.0453 720  13.069 <0.0001
+
+Results are averaged over the levels of: condition 
+Note: contrasts are still on the scale(3.41, 1.79) scale. Consider using
+      regrid() if you want contrasts of back-transformed estimates. 
+Degrees-of-freedom method: kenward-roger 

@@ -1,0 +1,27 @@
+context = In Context, condition = anomalous:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM  -1.1349 0.0909 720 -12.484 <0.0001
+
+context = In Isolation, condition = anomalous:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM  -0.5304 0.0909 720  -5.834 <0.0001
+
+context = In Context, condition = conventional:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM  -0.0408 0.0909 720  -0.449  0.6537
+
+context = In Isolation, condition = conventional:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM   0.1261 0.0909 720   1.387  0.1658
+
+context = In Context, condition = creative:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM  -0.0260 0.0909 720  -0.286  0.7753
+
+context = In Isolation, condition = creative:
+ contrast    estimate     SE  df t.ratio p.value
+ human - LLM   0.1669 0.0909 720   1.836  0.0668
+
+Note: contrasts are still on the scale(5.37, 1.66) scale. Consider using
+      regrid() if you want contrasts of back-transformed estimates. 
+Degrees-of-freedom method: kenward-roger 
