@@ -3,7 +3,7 @@ Online repository containing the code, data, and reproducible analysis pipelines
 
 ## README
 ### Prompts Folder 
-Contains the prompts used to obtain LLM estimates for each rating type for each poetic device. Each file contains six prompts- familiarity, meaningfulness and pleasure for both metaphor and verbing in either full (full context) or reduced (nocontext) context.
+Contains the API prompts used to obtain LLM estimates for each rating type for each poetic device. Each python file contains six prompts- familiarity, meaningfulness and pleasure for both metaphor and verbing in either full (full context) or reduced (nocontext) context.
 
 ### Scripts folder
 Contains the R scripts used to conduct the analyses and create the figures presented in the MS. Note that across these some naming conventions differ to the paper- norm type refers to rating source (human or LLM), the context conditions are referred to as 'in context' and 'in isolation' rather than 'full context' and 'reduced context'.
